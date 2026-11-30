@@ -1189,9 +1189,12 @@ footer .lines { display: grid; gap: 6px; flex: 1; min-width: 0 }
 
   function viewChannels() {
     const all = Object.values(members).sort((a, b) => a.school.localeCompare(b.school));
-    const groups = (L.conferences || []).slice().sort((a, b) => a.tier - b.tier)
-      .map(c => ({ title: `Tier ${c.tier} · ${c.name}`, list: all.filter(m => confOf(m) === c) })).filter(g => g.list.length);
-    const rest = all.filter(m => !confOf(m));
+    // Grouped by coach tier (league.json coachTiers, the same tiers as the app); conferences only if no tiers are set
+    const CT = L.coachTiers || {}, tierOf = m => { const k = Object.keys(CT).find(s => s !== '_about' && s.toLowerCase() === m.school.toLowerCase()); return k ? +CT[k] : null; };
+    const useT = all.some(m => tierOf(m) != null);
+    const groups = useT ? [1, 2, 3, 4, 5].map(t => ({ title: `Tier ${t}`, list: all.filter(m => tierOf(m) === t) })).filter(g => g.list.length)
+      : (L.conferences || []).slice().sort((a, b) => a.tier - b.tier).map(c => ({ title: `Tier ${c.tier} · ${c.name}`, list: all.filter(m => confOf(m) === c) })).filter(g => g.list.length);
+    const rest = all.filter(m => useT ? tierOf(m) == null : !confOf(m));
     if (rest.length) groups.push({ title: groups.length ? 'Other' : '', list: rest });
     const tile = m => profilesOn() ? `
         <div class="ch pro${liveOf(m) ? ' on' : ''}" style="${scVars(m)}" data-q="${esc((m.display + ' ' + m.school + ' ' + m.abbr).toLowerCase())}">
