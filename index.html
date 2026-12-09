@@ -1099,11 +1099,11 @@ footer .lines { display: grid; gap: 6px; flex: 1; min-width: 0 }
     if (id === 'vb-home' && !still) v.addEventListener('timeupdate', () => box.classList.toggle('vb-reveal', v.currentTime > 12.4));
   }
 
-  function promoAd() {          // Mikey Tomalini's Power Rankings video, round two (through Week 7; the first one, through Week 4, is still at vid/mikey-rankings-w4.mp4); shown on the current season's home pages only
+  function promoAd() {          // Mikey Tomalini's end-of-season video (Season 5 final rankings, pick'em, bracket preview, his champion). Wide cut only: there is no vertical cut of this one, so phones get the wide one. Earlier ones are in data/shows.json
     if (document.body.classList.contains('archive')) return '';
-    const vert = window.matchMedia && window.matchMedia('(max-width: 640px) and (orientation: portrait)').matches;
-    const f = 'vid/mikey-rankings-w7' + (vert ? '-vert' : '');
-    return `<section class="promo-ad${vert ? ' vert' : ''}" aria-label="Power Rankings promo"><video id="promo-vid" src="${f}.mp4?v=3" poster="${f}.jpg?v=3" muted loop playsinline autoplay preload="metadata"></video><span class="promo-tag">Out now</span><button type="button" class="promo-snd" id="promo-snd" aria-pressed="false">Tap for sound</button><div class="promo-cap"><b>Mikey's Top 25 Power Rankings</b> · Best overall, best offense, best defense. User vs user games only. <a href="#power">See the rankings &rarr;</a></div></section>`;
+    const vert = false;
+    const f = 'vid/mikey-rankings-final-s5';
+    return `<section class="promo-ad${vert ? ' vert' : ''}" aria-label="Power Rankings promo"><video id="promo-vid" src="${f}.mp4?v=4" poster="${f}.jpg?v=4" muted loop playsinline autoplay preload="metadata"></video><span class="promo-tag">Out now</span><button type="button" class="promo-snd" id="promo-snd" aria-pressed="false">Tap for sound</button><div class="promo-cap"><b>Mikey's Final Power Rankings</b> · Season 5 top 25, his championship week pick'em, the playoff bracket, and his pick to win it all. <a href="#power">See the rankings &rarr;</a></div></section>`;
   }
   function initPromo() {
     const v = document.getElementById('promo-vid'), b = document.getElementById('promo-snd');
@@ -1737,9 +1737,9 @@ footer .lines { display: grid; gap: 6px; flex: 1; min-width: 0 }
     const sub = `Season ${esc(P.season)} &middot; through ${esc(P.through)} &middot; ${esc(P.games)} user-vs-user games`;
     if (!kind) {
       app.innerHTML = `<p class="st-crumb"><a href="#stats">Stats</a><span>/</span><span>Power Rankings</span></p><h1 class="st-h">Power Rankings</h1><p class="st-sub">Mikey's Top 25. ${sub}.</p>
-        ${(() => { const vert = window.matchMedia && window.matchMedia('(max-width: 640px) and (orientation: portrait)').matches; const f = 'vid/mikey-rankings-w7' + (vert ? '-vert' : ''); return `<section class="promo-ad${vert ? ' vert' : ''}" aria-label="Mikey's Power Rankings video"><video src="${f}.mp4?v=3" poster="${f}.jpg?v=3" controls playsinline preload="metadata"></video></section>`; })()}
+        ${(() => { const vert = false; const f = 'vid/mikey-rankings-final-s5'; return `<section class="promo-ad${vert ? ' vert' : ''}" aria-label="Mikey's Power Rankings video"><video src="${f}.mp4?v=4" poster="${f}.jpg?v=4" controls playsinline preload="metadata"></video></section>`; })()}
         <div class="st-tiles">${Object.keys(PRK).map(k => { const r = P[k][0], m = prTeam(r.team); return `<a class="st-tile" href="#power-${k}" style="--accent:${esc(m.color || '')}"><span class="k" style="background:#f3b234;color:#14100a">Top 25</span><b>${PRK[k][0]}</b><span class="d">${PRK[k][1]}s, ranked.</span><span class="lead">${prLogo(m)}<span>No. 1: ${esc(r.team)}</span></span><span class="go" style="color:#f3b234">See the list &rarr;</span></a>`; }).join('')}</div><div id="pr-past"></div>`;
-      loadShows().then(S => { const el = document.getElementById('pr-past'); const old = (S.rankings || []).filter(x => !/mikey-rankings-w7/.test(x.src)); if (el && old.length) el.innerHTML = `<h2 class="st-h" style="font-size:26px;margin-top:28px">Earlier rankings videos</h2><div class="show-grid">${old.map(x => showCard(x, 'Mikey')).join('')}</div>`; });
+      loadShows().then(S => { const el = document.getElementById('pr-past'); const old = (S.rankings || []).filter(x => !/mikey-rankings-final-s5/.test(x.src)); if (el && old.length) el.innerHTML = `<h2 class="st-h" style="font-size:26px;margin-top:28px">Earlier rankings videos</h2><div class="show-grid">${old.map(x => showCard(x, 'Mikey')).join('')}</div>`; });
       return;
     }
     const rows = P[kind], one = v => v == null ? null : (+v).toFixed(1);
