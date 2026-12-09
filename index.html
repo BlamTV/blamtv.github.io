@@ -1105,6 +1105,11 @@ footer .lines { display: grid; gap: 6px; flex: 1; min-width: 0 }
     const f = 'vid/mikey-rankings-final-s5';
     return `<section class="promo-ad${vert ? ' vert' : ''}" aria-label="Power Rankings promo"><video id="promo-vid" src="${f}.mp4?v=4" poster="${f}.jpg?v=4" muted loop playsinline autoplay preload="metadata"></video><span class="promo-tag">Out now</span><button type="button" class="promo-snd" id="promo-snd" aria-pressed="false">Tap for sound</button><div class="promo-cap"><b>Mikey's Final Power Rankings</b> · Season 5 top 25, his championship week pick'em, the playoff bracket, and his pick to win it all. <a href="#power">See the rankings &rarr;</a></div></section>`;
   }
+  function interviewAd() {      // Buckie's newest interview on the front page (Alabama's Coach Saint Nick, Championship Week). Plays on a tap, so it never fights Mikey's video for sound. All interviews: data/shows.json
+    if (document.body.classList.contains('archive')) return '';
+    const f = 'vid/buckie-int-alabama';
+    return `<section class="promo-ad" aria-label="Buckie Sands interview"><video src="${f}.mp4?v=1" poster="${f}.jpg?v=1" controls playsinline preload="none"></video><span class="promo-tag">New interview</span><div class="promo-cap"><b>Buckie Sands, One on One with Coach Saint Nick</b> · Alabama's coach on the No. 1 seed, the Maryland rematch, and what he's got to say to Mikey. <a href="#buckie">All interviews &rarr;</a></div></section>`;
+  }
   function initPromo() {
     const v = document.getElementById('promo-vid'), b = document.getElementById('promo-snd');
     if (!v || !b) return;
@@ -1135,7 +1140,7 @@ footer .lines { display: grid; gap: 6px; flex: 1; min-width: 0 }
       return `<a href="#week-${w}" class="${n ? '' : 'empty'}" ${w === wk ? 'aria-current="page"' : ''}><small>${e && (e.chip || e.label) ? esc(e.chip || e.label) : 'Week'}</small><b>${e && e.label && !e.chip ? '' : w}</b><i>${n}</i></a>`;
     }).join('') + (unsorted ? `<a href="#unsorted" ${wk === null ? 'aria-current="page"' : ''}><small>Other</small><b>…</b><i>${unsorted}</i></a>` : '');
     const start = (L.weeks || []).find(x => x.season === L.season && x.week === wk);
-    app.innerHTML = `${banner()}${liveStrip()}${promoAd()}${vbHero('vb-home', 'vid/weeks-banner.mp4?v=2', `Blam League · Season ${esc(L.season)}`, 'Game<span>day</span>', 'Every game. Every sideline.', '50% 80%')}
+    app.innerHTML = `${banner()}${liveStrip()}${interviewAd()}${promoAd()}${vbHero('vb-home', 'vid/weeks-banner.mp4?v=2', `Blam League · Season ${esc(L.season)}`, 'Game<span>day</span>', 'Every game. Every sideline.', '50% 80%')}
       <div class="weekhead"><div><h1>${esc(weekLabel(L.season, wk))}</h1>
         <p>Season ${L.season}${start ? ' · advanced ' + esc(fmtDate(start.start)) : ''}</p></div>
         <span class="count">${list.length} stream${list.length === 1 ? '' : 's'}</span></div>

@@ -1,52 +1,66 @@
 {
-  "_about": "Buckie's interviews and Mikey's power rankings videos. The website's Buckie and Power Rankings pages and the GameNStreetz app both read this file, newest first. Video paths are relative to https://blamtv.github.io/.",
-  "interviews": [
-    {
-      "id": "s5-maryland",
-      "title": "One on One with Coach Alex Chang",
-      "team": "Maryland",
-      "coach": "Alex Chang",
-      "twitch": "changknd",
-      "season": 5,
-      "when": "Season 5, Week 8",
-      "date": "2026-11-28",
-      "length": "2:58",
-      "src": "vid/buckie-int-maryland.mp4",
-      "poster": "vid/buckie-int-maryland.jpg",
-      "blurb": "Maryland took down Georgia, Florida State and Alabama. Buckie asks Coach Chang what clicked, how he became the rumored best user catcher in the league, what's really going on with TCU, and whether No. 6 in Mikey's rankings is too low."
-    }
-  ],
-  "rankings": [
-    {
-      "id": "s5-final",
-      "title": "Mikey's Final Power Rankings and Playoff Picks",
-      "when": "Season 5, end of the regular season",
-      "length": "3:23",
-      "src": "vid/mikey-rankings-final-s5.mp4",
-      "poster": "vid/mikey-rankings-final-s5.jpg",
-      "blurb": "TCU finishes No. 1. Mikey's championship week pick'em, his bracket round by round, and his pick to win it all."
-    },
-    {
-      "id": "s5-round2",
-      "title": "Mikey's Power Rankings: Round Two",
-      "when": "Season 5, through Week 7",
-      "length": "1:45",
-      "src": "vid/mikey-rankings-w7.mp4",
-      "src_vert": "vid/mikey-rankings-w7-vert.mp4",
-      "poster": "vid/mikey-rankings-w7.jpg",
-      "poster_vert": "vid/mikey-rankings-w7-vert.jpg",
-      "blurb": "TCU still runs the league, Maryland keeps pace, and the full countdown from 25."
-    },
-    {
-      "id": "s5-round1",
-      "title": "Mikey's Power Rankings: Round One",
-      "when": "Season 5, through Week 4",
-      "length": "1:31",
-      "src": "vid/mikey-rankings-w4.mp4",
-      "src_vert": "vid/mikey-rankings-w4-vert.mp4",
-      "poster": "vid/mikey-rankings-w4.jpg",
-      "poster_vert": "vid/mikey-rankings-w4-vert.jpg",
-      "blurb": "The first ever Mikey Tomalini power rankings. TCU on top."
-    }
-  ]
+ "_about": "Buckie's interviews and Mikey's power rankings videos. The website's Buckie and Power Rankings pages and the GameNStreetz app both read this file, newest first. Video paths are relative to https://blamtv.github.io/.",
+ "interviews": [
+  {
+   "id": "s5-alabama",
+   "title": "One on One with Coach Saint Nick",
+   "team": "Alabama",
+   "coach": "Saint Nick",
+   "twitch": "r3al3st260",
+   "season": 5,
+   "when": "Season 5, Championship Week",
+   "date": "2026-12-09",
+   "length": "1:57",
+   "src": "vid/buckie-int-alabama.mp4",
+   "poster": "vid/buckie-int-alabama.jpg",
+   "blurb": "The No. 1 seed sits down with Buckie before the SEC title game. Coach Saint Nick on the rankings, the best offense in the league, the Maryland rematch, Mikey picking TCU, and whether that defense can win a championship."
+  },
+  {
+   "id": "s5-maryland",
+   "title": "One on One with Coach Alex Chang",
+   "team": "Maryland",
+   "coach": "Alex Chang",
+   "twitch": "changknd",
+   "season": 5,
+   "when": "Season 5, Week 8",
+   "date": "2026-11-28",
+   "length": "2:58",
+   "src": "vid/buckie-int-maryland.mp4",
+   "poster": "vid/buckie-int-maryland.jpg",
+   "blurb": "Maryland took down Georgia, Florida State and Alabama. Buckie asks Coach Chang what clicked, how he became the rumored best user catcher in the league, what's really going on with TCU, and whether No. 6 in Mikey's rankings is too low."
+  }
+ ],
+ "rankings": [
+  {
+   "id": "s5-final",
+   "title": "Mikey's Final Power Rankings and Playoff Picks",
+   "when": "Season 5, end of the regular season",
+   "length": "3:23",
+   "src": "vid/mikey-rankings-final-s5.mp4",
+   "poster": "vid/mikey-rankings-final-s5.jpg",
+   "blurb": "TCU finishes No. 1. Mikey's championship week pick'em, his bracket round by round, and his pick to win it all."
+  },
+  {
+   "id": "s5-round2",
+   "title": "Mikey's Power Rankings: Round Two",
+   "when": "Season 5, through Week 7",
+   "length": "1:45",
+   "src": "vid/mikey-rankings-w7.mp4",
+   "src_vert": "vid/mikey-rankings-w7-vert.mp4",
+   "poster": "vid/mikey-rankings-w7.jpg",
+   "poster_vert": "vid/mikey-rankings-w7-vert.jpg",
+   "blurb": "TCU still runs the league, Maryland keeps pace, and the full countdown from 25."
+  },
+  {
+   "id": "s5-round1",
+   "title": "Mikey's Power Rankings: Round One",
+   "when": "Season 5, through Week 4",
+   "length": "1:31",
+   "src": "vid/mikey-rankings-w4.mp4",
+   "src_vert": "vid/mikey-rankings-w4-vert.mp4",
+   "poster": "vid/mikey-rankings-w4.jpg",
+   "poster_vert": "vid/mikey-rankings-w4-vert.jpg",
+   "blurb": "The first ever Mikey Tomalini power rankings. TCU on top."
+  }
+ ]
 }
