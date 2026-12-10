@@ -32,6 +32,15 @@
  ],
  "rankings": [
   {
+   "id": "s5-playoffs",
+   "title": "Mikey's Playoff Power Rankings",
+   "when": "Season 5, going into the playoffs",
+   "length": "3:51",
+   "src": "vid/mikey-rankings-playoffs-s5.mp4",
+   "poster": "vid/mikey-rankings-playoffs-s5.jpg",
+   "blurb": "Mikey went 3-1 in Championship Week and owns the miss. TCU holds No. 1 with Alabama level, West Virginia jumps five spots, and he picks the new 12-team bracket round by round."
+  },
+  {
    "id": "s5-final",
    "title": "Mikey's Final Power Rankings and Playoff Picks",
    "when": "Season 5, end of the regular season",
