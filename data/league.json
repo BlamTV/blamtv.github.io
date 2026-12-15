@@ -91,7 +91,8 @@
     "North Carolina": 5,
     "Stanford": 5,
     "UCLA": 5,
-    "USF": 5
+    "USF": 5,
+    "Michigan": 5
   },
   "conferences": [
     { "tier": 1, "name": "SEC", "schools": ["Florida State", "Georgia", "LSU", "Miami", "Alabama", "Ole Miss", "Oklahoma"] },
