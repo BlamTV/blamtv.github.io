@@ -65,14 +65,12 @@
     "Georgia": 1,
     "Maryland": 1,
     "Miami": 4,
-    "Oklahoma": 1,
+    "Oklahoma": 2,
     "TCU": 1,
     "Auburn": 3,
-    "Florida": 2,
     "LSU": 2,
     "Ohio State": 2,
     "Ole Miss": 2,
-    "Oregon": 2,
     "USC": 2,
     "Indiana": 3,
     "Penn State": 4,
@@ -89,7 +87,9 @@
     "Stanford": 4,
     "USF": 4,
     "Illinois": 3,
-    "South Carolina": 3
+    "South Carolina": 3,
+    "Clemson": 2,
+    "West Virginia": 2
   },
   "conferences": [
     { "tier": 1, "name": "SEC", "schools": ["Florida State", "Georgia", "LSU", "Miami", "Alabama", "Ole Miss", "Oklahoma"] },
