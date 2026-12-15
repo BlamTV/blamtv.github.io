@@ -196,6 +196,9 @@ main { padding-block: 22px 48px; min-height: 60vh }
 .game .at { font: 800 14px/1 var(--display); color: var(--muted) }
 .game .ko { grid-column: 1 / -1; justify-self: center; font: 700 12px/1.2 var(--body); color: var(--accent); padding: 0 8px 6px; text-align: center }
 .game .ko small { font-weight: 500; color: var(--muted) }
+.game .yt { grid-column: 1 / -1; justify-self: center; font: 600 12px/1.4 var(--body); color: var(--muted); padding: 0 8px 6px; text-align: center }
+.game .yt a { color: var(--accent); font-weight: 700 }
+.game .yt a:hover { text-decoration: underline }
 .tm { display: flex; align-items: center; gap: 8px; min-width: 0; padding: 6px; border-radius: 8px }
 a.tm:hover { background: var(--raise) }
 .tm .av { display: grid; color: var(--ink) }
@@ -866,6 +869,21 @@ footer .lines { display: grid; gap: 6px; flex: 1; min-width: 0 }
     const when = d.toLocaleString(undefined, { weekday: 'short', month: 'short', day: 'numeric', hour: 'numeric', minute: '2-digit', timeZoneName: 'short' });
     return `<span class="ko"><time datetime="${esc(iso)}">${past ? 'Played' : 'Kickoff'} ${esc(when)}</time> <small>set by the coaches</small></span>`;
   }
+  // Full game film on the league's YouTube channel (Hamma uploads every broadcast there, because Twitch deletes them). Read live from the app.
+  let YT = {};
+  async function loadYoutubeFilm() {
+    try {
+      const r = await fetch(GNS.url + '/rest/v1/rpc/public_youtube_film', { method: 'POST', cache: 'no-store', headers: { apikey: GNS.key, Authorization: 'Bearer ' + GNS.key, 'Content-Type': 'application/json' }, body: JSON.stringify({ p_slug: GNS.slug }) });
+      if (!r.ok) return false;
+      const rows = await r.json(), next = {};
+      for (const v of Array.isArray(rows) ? rows : []) if (v && /^[\w-]{11}$/.test(v.id || '')) (next[timeKey(v.s, v.w, v.a, v.h)] = next[timeKey(v.s, v.w, v.a, v.h)] || []).push(v);
+      const changed = JSON.stringify(next) !== JSON.stringify(YT); YT = next; return changed;
+    } catch (e) { return false; }
+  }
+  function ytLine(aw, hm, season, week) {
+    const list = YT[timeKey(season, week, aw, hm)]; if (!list || !list.length) return '';
+    return `<span class="yt">Full game on YouTube: ${list.map(v => `<a href="https://youtu.be/${esc(v.id)}" target="_blank" rel="noopener">${esc(v.t)} broadcast${v.n > 1 ? ' ' + v.p : ''}</a>`).join(' · ')}</span>`;
+  }
   let SYNC = {};
   const kickoffOf = id => { const k = SYNC && SYNC[String(id)]; return k && typeof k.kickoff === 'number' ? k.kickoff : null; };
   const members = {}, bySlug = {};
@@ -1006,7 +1024,7 @@ footer .lines { display: grid; gap: 6px; flex: 1; min-width: 0 }
     const row = ([aw, hm]) => {
       const st = isStar(aw, hm), rv = rivalryOf(aw, hm), ct = champ(aw, hm);
       const tags = st || rv || ct ? `<div class="tags">${ct ? `<span class="ct">${esc(ct)}</span>` : ''}${st ? '<span class="gw">★ Game of the Week</span>' : ''}${rv ? `<span class="rv"><span class="rv-pill">Rivalry</span>${rv.name ? esc(rv.name) : ''}</span>` : ''}</div>` : '';
-      return `<div class="game${st ? ' star' : ''}${rv ? ' rival' : ''}">${tags}${teamCell(aw, hm, season, week)}<span class="at">@</span>${teamCell(hm, aw, season, week)}${kickoffLine(aw, hm, season, week)}${bothLink(aw, hm, season, week)}</div>`;
+      return `<div class="game${st ? ' star' : ''}${rv ? ' rival' : ''}">${tags}${teamCell(aw, hm, season, week)}<span class="at">@</span>${teamCell(hm, aw, season, week)}${kickoffLine(aw, hm, season, week)}${bothLink(aw, hm, season, week)}${ytLine(aw, hm, season, week)}</div>`;
     };
     return `<h2 class="section-h">Matchups</h2>${rivBar}<div class="mu-list">${games.map(row).join('')}</div><h2 class="section-h">All streams</h2>`;
   }
@@ -2339,9 +2357,9 @@ footer .lines { display: grid; gap: 6px; flex: 1; min-width: 0 }
     startStats();
     addEventListener('hashchange', render);
     if (!archSeason) {          // game times from the app: now, then every five minutes. The page is redrawn only when a time changed and matchups are on screen.
-      const tick = () => Promise.all([loadGameTimes(), loadLeagueLive()]).then(ch => { if (ch.some(Boolean) && (app.querySelector('.mu-list') || (ch[1] && /^#?(home)?$/.test(location.hash)))) render(); });
+      const tick = () => Promise.all([loadGameTimes(), loadLeagueLive(), loadYoutubeFilm()]).then(ch => { if (ch.some(Boolean) && (app.querySelector('.mu-list') || (ch[1] && /^#?(home)?$/.test(location.hash)))) render(); });
       tick(); setInterval(tick, 5 * 60e3);
-    }
+    } else loadYoutubeFilm().then(ch => { if (ch && app.querySelector('.mu-list')) render(); });          // a past season: its film on YouTube is the one thing still read live
   }
   init();
 })();
