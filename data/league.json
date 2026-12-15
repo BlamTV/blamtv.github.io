@@ -98,7 +98,7 @@
     { "tier": 2, "name": "Big 10", "schools": ["Auburn", "TCU", "Maryland", "USC", "Washington", "Ohio State", "Arizona State"] },
     { "tier": 3, "name": "ACC", "schools": ["Clemson", "Florida", "Penn State", "Texas", "Indiana", "Oregon"] },
     { "tier": 4, "name": "Big 12", "schools": ["Illinois", "USF", "West Virginia", "Nebraska", "Stanford", "Virginia Tech"] },
-    { "tier": 5, "name": "Pac 12", "schools": ["Louisville", "Iowa", "UCLA", "Pitt", "North Carolina", "South Carolina"] }
+    { "tier": 5, "name": "Pac 12", "schools": ["Louisville", "Iowa", "UCLA", "Pitt", "North Carolina", "South Carolina", "Michigan"] }
   ],
 
   "schedule": [
