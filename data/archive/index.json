@@ -1,6 +1,14 @@
 {
  "seasons": [
   {
+   "season": 5,
+   "label": "Season 5",
+   "game": "College Football 27",
+   "champion": "Maryland",
+   "path": "data/archive/season-5/",
+   "archived": "2026-12-15T04:34:37Z"
+  },
+  {
    "season": 4,
    "label": "Season 4",
    "game": "College Football 27",

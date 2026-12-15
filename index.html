@@ -1147,8 +1147,8 @@ footer .lines { display: grid; gap: 6px; flex: 1; min-width: 0 }
     }).join('') + (unsorted ? `<a href="#unsorted" ${wk === null ? 'aria-current="page"' : ''}><small>Other</small><b>…</b><i>${unsorted}</i></a>` : '');
     const start = (L.weeks || []).find(x => x.season === L.season && x.week === wk);
     app.innerHTML = `${banner()}${liveStrip()}${interviewAd()}${promoAd()}${vbHero('vb-home', 'vid/weeks-banner.mp4?v=2', `Blam League · Season ${esc(L.season)}`, 'Game<span>day</span>', 'Every game. Every sideline.', '50% 80%')}
-      <div class="weekhead"><div><h1>${esc(weekLabel(L.season, wk))}</h1>
-        <p>Season ${L.season}${start ? ' · advanced ' + esc(fmtDate(start.start)) : ''}</p></div>
+      <div class="weekhead"><div><h1>${weeks.length ? esc(weekLabel(L.season, wk)) : 'Season ' + esc(L.season)}</h1>
+        <p>${weeks.length ? 'Season ' + L.season + (start ? ' · advanced ' + esc(fmtDate(start.start)) : '') : 'Schedule coming soon · latest streams below'}</p></div>
         <span class="count">${list.length} stream${list.length === 1 ? '' : 's'}</span></div>
       <nav class="sched" aria-label="Weeks">${chips}</nav>
       ${wk !== null ? playoffLink(wk) + gotw(L.season, wk) + matchups(L.season, wk) : ''}
@@ -1711,7 +1711,7 @@ footer .lines { display: grid; gap: 6px; flex: 1; min-width: 0 }
     if (LIVE !== undefined) return LIVE;
     try {
       const r = await fetch(GNS.url + '/rest/v1/rpc/public_site_stats', { method: 'POST', cache: 'no-store', headers: { apikey: GNS.key, Authorization: 'Bearer ' + GNS.key, 'Content-Type': 'application/json' }, body: JSON.stringify({ p_slug: GNS.slug }) });
-      const d = r.ok ? await r.json() : null; LIVE = d && d.power && d.power.overall && d.season === L.season ? d : null;
+      const d = r.ok ? await r.json() : null; LIVE = d && d.power && d.power.overall && (d.season === L.season || (d.season === L.season - 1 && !seasonWeeks().length)) ? d : null;   // before a new season's first week, the season just finished still shows (its own season number is printed)
     } catch (e) { LIVE = null; }
     return LIVE;
   }

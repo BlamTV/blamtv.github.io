@@ -3,7 +3,7 @@
 
   "game": "College Football 27",
 
-  "season": 5,
+  "season": 6,
 
   "features": { "chat": false, "comments": false, "profiles": false, "chatProviders": ["twitch"] },
 
@@ -35,7 +35,18 @@
     { "season": 5, "week": 5, "start": "2026-11-21T13:03:00-06:00" },
     { "season": 5, "week": 6, "start": "2026-11-22T22:05:00-06:00" },
     { "season": 5, "week": 7, "start": "2026-11-24T11:00:00-06:00" },
-    { "season": 5, "week": 8, "start": "2026-11-25T23:00:00-06:00" }
+    { "season": 5, "week": 8, "start": "2026-11-25T23:00:00-06:00" },
+    { "season": 5, "week": 9, "start": "2026-11-28T06:34:11Z" },
+    { "season": 5, "week": 10, "start": "2026-11-30T02:15:08Z" },
+    { "season": 5, "week": 11, "start": "2026-12-02T02:00:00Z" },
+    { "season": 5, "week": 12, "start": "2026-12-04T19:23:53Z" },
+    { "season": 5, "week": 13, "start": "2026-12-05T03:11:58Z" },
+    { "season": 5, "week": 14, "start": "2026-12-08T02:41:38Z" },
+    { "season": 5, "week": 15, "label": "Championship Week", "chip": "Champ", "start": "2026-12-09T02:47:54Z" },
+    { "season": 5, "week": 16, "label": "Playoff · First Round", "chip": "R1", "start": "2026-12-10T04:35:43Z" },
+    { "season": 5, "week": 17, "label": "Playoff · Quarterfinals", "chip": "QF", "start": "2026-12-11T04:47:23Z" },
+    { "season": 5, "week": 18, "label": "Playoff · Semifinals", "chip": "SF", "start": "2026-12-12T21:15:09Z" },
+    { "season": 5, "week": 19, "label": "National Championship", "chip": "NC", "start": "2026-12-13T21:41:43Z" }
   ],
 
   "titleMustIncludeAny": ["blam"],
@@ -53,7 +64,7 @@
     "Florida State": 1,
     "Georgia": 1,
     "Maryland": 1,
-    "Notre Dame": 1,
+    "Miami": 1,
     "Oklahoma": 1,
     "TCU": 1,
     "Auburn": 2,
@@ -80,17 +91,28 @@
     "North Carolina": 5,
     "Stanford": 5,
     "UCLA": 5,
-    "Utah": 5
+    "USF": 5
   },
   "conferences": [
-    { "tier": 1, "name": "SEC", "schools": ["Florida State", "Georgia", "LSU", "Notre Dame", "Alabama", "Ole Miss", "Oklahoma"] },
+    { "tier": 1, "name": "SEC", "schools": ["Florida State", "Georgia", "LSU", "Miami", "Alabama", "Ole Miss", "Oklahoma"] },
     { "tier": 2, "name": "Big 10", "schools": ["Auburn", "TCU", "Maryland", "USC", "Washington", "Ohio State", "Arizona State"] },
     { "tier": 3, "name": "ACC", "schools": ["Clemson", "Florida", "Penn State", "Texas", "Indiana", "Oregon"] },
-    { "tier": 4, "name": "Big 12", "schools": ["Illinois", "Utah", "West Virginia", "Nebraska", "Stanford", "Virginia Tech"] },
+    { "tier": 4, "name": "Big 12", "schools": ["Illinois", "USF", "West Virginia", "Nebraska", "Stanford", "Virginia Tech"] },
     { "tier": 5, "name": "Pac 12", "schools": ["Louisville", "Iowa", "UCLA", "Pitt", "North Carolina", "South Carolina"] }
   ],
 
   "schedule": [
+    { "season": 5, "week": 19, "games": [["Florida State", "Maryland"]] },
+    { "season": 5, "week": 18, "games": [["LSU", "Maryland"], ["Florida State", "TCU"]] },
+    { "season": 5, "week": 17, "games": [["Maryland", "West Virginia"], ["LSU", "Alabama"], ["Georgia", "TCU"], ["Florida State", "Oregon"]] },
+    { "season": 5, "week": 16, "games": [["Illinois", "Maryland"], ["LSU", "Clemson"], ["Stanford", "Georgia"], ["Florida State", "Florida"]] },
+    { "season": 5, "week": 15, "games": [["North Carolina", "Stanford"], ["West Virginia", "Clemson"], ["Illinois", "South Carolina"], ["Alabama", "Maryland"], ["Florida", "Oregon"]] },
+    { "season": 5, "week": 14, "games": [["Mississippi State", "Ole Miss"], ["Nebraska", "Iowa"], ["Michigan", "Ohio State"], ["Georgia Tech", "Georgia"], ["Virginia", "Virginia Tech"], ["Illinois", "Northwestern"], ["Kentucky", "Louisville"], ["NC State", "North Carolina"], ["UCLA", "Texas Tech"], ["Memphis", "Pitt"], ["TCU", "Oklahoma"], ["Oregon State", "LSU"], ["Washington", "Penn State"], ["Utah", "Stanford"], ["Notre Dame", "USC"], ["Auburn", "Alabama"], ["South Carolina", "Clemson"], ["Florida", "Florida State"], ["West Virginia", "Washington State"], ["Purdue", "Indiana"], ["Arizona State", "Arizona"]] },
+    { "season": 5, "week": 13, "games": [["Virginia Tech", "Indiana"], ["Notre Dame", "Georgia"], ["Ole Miss", "Ohio State"], ["Auburn", "Oregon State"], ["USC", "UCLA"], ["West Virginia", "Penn State"], ["Stanford", "Cal"], ["Pitt", "Arizona State"], ["Oklahoma", "Maryland"], ["LSU", "Michigan"], ["North Carolina", "Georgia Tech"], ["Illinois", "Nebraska"], ["SMU", "South Carolina"], ["Florida", "Oregon"], ["Florida State", "Baylor"], ["Navy", "Alabama"], ["Texas Tech", "Louisville"], ["Clemson", "Washington"]] },
+    { "season": 5, "week": 12, "games": [["West Virginia", "Washington"], ["Penn State", "Clemson"], ["Virginia Tech", "Purdue"], ["Indiana", "Washington State"], ["Illinois", "Memphis"], ["Rutgers", "Arizona State"], ["Nebraska", "Pitt"], ["South Carolina", "Texas"], ["Oregon", "USC"], ["Utah", "Florida"], ["LSU", "Ole Miss"], ["Michigan", "Auburn"], ["Ohio State", "Oregon State"], ["Stanford", "North Carolina"], ["Louisville", "NC State"], ["Georgia Tech", "UCLA"], ["Georgia", "Oklahoma"], ["Navy", "Florida State"], ["Notre Dame", "TCU"], ["Alabama", "Baylor"]] },
+    { "season": 5, "week": 11, "games": [["UCLA", "North Carolina"], ["Washington State", "Penn State"], ["Oregon State", "Florida"], ["Clemson", "West Virginia"], ["Washington", "Purdue"], ["Pitt", "Illinois"], ["Georgia", "Navy"], ["Florida State", "Alabama"], ["Memphis", "Nebraska"], ["TCU", "Baylor"], ["Miami", "Maryland"], ["Iowa", "Louisville"], ["Georgia Tech", "Stanford"], ["Arizona State", "South Carolina"], ["Indiana", "Virginia"], ["Texas", "Rutgers"], ["LSU", "Ohio State"], ["Oklahoma", "Notre Dame"], ["Ole Miss", "Auburn"]] },
+    { "season": 5, "week": 10, "games": [["Oregon", "LSU"], ["Pitt", "South Carolina"], ["Virginia", "West Virginia"], ["Washington", "Indiana"], ["USC", "Oregon State"], ["Florida State", "Utah"], ["Florida", "Georgia"], ["Baylor", "Maryland"], ["Ohio State", "Auburn"], ["Michigan", "Ole Miss"], ["Virginia Tech", "Penn State"], ["Purdue", "Clemson"], ["Illinois", "Rutgers"], ["North Carolina", "Iowa"], ["Stanford", "Notre Dame"], ["Alabama", "Oklahoma"], ["NC State", "UCLA"], ["Nebraska", "Arizona State"]] },
+    { "season": 5, "week": 9, "games": [["Florida State", "TCU"], ["Rutgers", "Nebraska"], ["Florida", "Ohio State"], ["USC", "Texas"], ["Auburn", "LSU"], ["Clemson", "Washington State"], ["Louisville", "UCLA"], ["Notre Dame", "Baylor"], ["SMU", "Pitt"], ["Oklahoma", "Navy"], ["Ole Miss", "Oregon"], ["Boston College", "Utah"], ["Iowa", "Stanford"], ["North Carolina", "Texas Tech"], ["South Carolina", "Memphis"], ["Penn State", "Purdue"], ["Virginia Tech", "Washington"], ["Indiana", "West Virginia"], ["Alabama", "Georgia"], ["Arizona State", "Illinois"]] },
     { "season": 5, "week": 8, "games": [
       ["UCLA", "Iowa"], ["Texas Tech", "Stanford"], ["Rutgers", "Pitt"], ["TCU", "Alabama"], ["USC", "LSU"],
       ["Washington", "Virginia"], ["Nebraska", "South Carolina"], ["Baylor", "Georgia"], ["Illinois", "SMU"], ["Washington State", "Virginia Tech"],
@@ -209,7 +231,7 @@
   "members": [
     { "twitch": "papitalabi123", "school": "Florida", "abbr": "UF", "color": "#0021A5", "logo": "img/teams/florida.webp" },
     { "twitch": "kingruthless1", "school": "LSU", "abbr": "LSU", "color": "#461D7C", "logo": "img/teams/lsu.webp" },
-    { "twitch": "oldgkenny28", "school": "Utah", "abbr": "UTAH", "color": "#CC0000", "logo": "img/teams/utah.webp" },
+    { "twitch": "oldgkenny28", "school": "USF", "abbr": "USF", "color": "#006747", "aliases": ["South Florida"] },
     { "twitch": "dreday2603", "school": "Stanford", "abbr": "STAN", "color": "#8C1515", "logo": "img/teams/stanford.jpg" },
     { "twitch": "shuffleman88", "school": "Ole Miss", "abbr": "MISS", "color": "#CE1126", "logo": "img/teams/ole-miss.webp" },
     { "twitch": "dig9a", "school": "Clemson", "abbr": "CLEM", "color": "#F56600", "logo": "img/teams/clemson-tiger.webp" },
@@ -225,7 +247,7 @@
     { "twitch": "OletDoiTT", "school": "North Carolina", "abbr": "UNC", "color": "#7BAFD4", "logo": "img/teams/north-carolina.webp" },
     { "twitch": "Kanga103", "school": "Florida State", "abbr": "FSU", "color": "#782F40", "logo": "img/teams/florida-state.webp" },
     { "twitch": "PKSHADOWMAN", "school": "Virginia Tech", "abbr": "VT", "color": "#630031", "logo": "img/teams/virginia-tech.webp" },
-    { "twitch": "choward0823", "school": "Notre Dame", "abbr": "ND", "color": "#0C2340", "logo": "img/teams/notre-dame.webp" },
+    { "twitch": "choward0823", "school": "Miami", "abbr": "MIA", "color": "#F47321" },
     { "twitch": "tmac18225", "school": "Georgia", "abbr": "UGA", "color": "#BA0C2F", "logo": "img/teams/georgia.webp" },
     { "twitch": "RadiOActivWaste", "school": "Washington", "abbr": "UW", "color": "#4B2E83", "logo": "img/teams/washington.webp" },
     { "twitch": "vacationpapi", "school": "Illinois", "abbr": "ILL", "color": "#E84A27", "logo": "img/teams/illinois.webp" },
