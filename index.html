@@ -1729,7 +1729,7 @@ footer .lines { display: grid; gap: 6px; flex: 1; min-width: 0 }
     if (LIVE !== undefined) return LIVE;
     try {
       const r = await fetch(GNS.url + '/rest/v1/rpc/public_site_stats', { method: 'POST', cache: 'no-store', headers: { apikey: GNS.key, Authorization: 'Bearer ' + GNS.key, 'Content-Type': 'application/json' }, body: JSON.stringify({ p_slug: GNS.slug }) });
-      const d = r.ok ? await r.json() : null; LIVE = d && d.power && d.power.overall && (d.season === L.season || (d.season === L.season - 1 && !seasonWeeks().length)) ? d : null;   // before a new season's first week, the season just finished still shows (its own season number is printed)
+      const d = r.ok ? await r.json() : null; LIVE = d && d.power && d.power.overall && (d.season === L.season || d.season === L.season - 1) ? d : null;   // until the new season has film, the app still serves the season just finished; it shows under its own season number
     } catch (e) { LIVE = null; }
     return LIVE;
   }
