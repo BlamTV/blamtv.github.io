@@ -1,6 +1,897 @@
 {
   "issues": [
     {
+      "id": "battle-for-the-throne",
+      "edition": "Issue 6",
+      "kicker": "Season 6 Preseason Special Edition",
+      "title": "The Battle for the Throne",
+      "dek": "Maryland Eyes a Historic Three-Peat as Alabama Seeks to Reclaim Its Empire",
+      "author": "BLAM News",
+      "date": "2026-12-15T22:35:00-06:00",
+      "season": "2031 College Football Season",
+      "cover": "img/blam-news-issue-006.webp",
+      "coverAlt": "BLAM Magazine Season 6 preview cover: Maryland coach Alex Chang on a throne with two championship trophies, Alabama’s head coach beside three trophies, and the TCU and Florida State head coaches. Two dynasties. One throne.",
+      "blocks": [
+        {
+          "h": "The Throne Belongs to Maryland",
+          "icon": "👑"
+        },
+        {
+          "p": "Five seasons. Two national championship programs. One increasingly competitive league.",
+          "lead": true
+        },
+        {
+          "p": "Welcome to Season 6 of the BLAM College Football League."
+        },
+        {
+          "p": "For three consecutive seasons, Alabama ruled college football with an iron fist. The Crimson Tide established the league’s first dynasty, leaving opposing coaches searching for answers."
+        },
+        {
+          "p": "Then came Maryland."
+        },
+        {
+          "p": "Under the leadership of Coach Alex Chang, the Terrapins have captured back-to-back national championships, officially establishing themselves as the reigning kings of BLAM."
+        },
+        {
+          "p": "After defeating TCU 38–29 in the 2029 National Championship, Maryland returned to the biggest stage in 2030, defeating Florida State 49–34 to secure its second consecutive title."
+        },
+        {
+          "p": "Yet despite winning back-to-back championships, Maryland enters Season 6 ranked third in the nation."
+        },
+        {
+          "p": "Alabama sits at No. 1. TCU sits at No. 2. The defending champions sit at No. 3."
+        },
+        {
+          "p": "The preseason rankings have spoken, but championships aren’t won in the preseason."
+        },
+        {
+          "pull": "Maryland has the trophies. Alabama wants its throne back.",
+          "pull2": "And the rest of BLAM is coming for both."
+        },
+        {
+          "h": "The Dynasty Wars: Alabama vs. Maryland",
+          "icon": "⚔️"
+        },
+        {
+          "p": "Through five seasons of BLAM football, only two programs have captured the national championship.",
+          "lead": true
+        },
+        {
+          "table": {
+            "cols": [
+              "Season",
+              "Champion",
+              "Runner-Up",
+              "Final Score"
+            ],
+            "rows": [
+              [
+                "Season 1 – 2026",
+                "Alabama",
+                "TCU",
+                "34–25"
+              ],
+              [
+                "Season 2 – 2027",
+                "Alabama",
+                "Georgia",
+                "49–31"
+              ],
+              [
+                "Season 3 – 2028",
+                "Alabama",
+                "Arizona State",
+                "28–10"
+              ],
+              [
+                "Season 4 – 2029",
+                "Maryland",
+                "TCU",
+                "38–29"
+              ],
+              [
+                "Season 5 – 2030",
+                "Maryland",
+                "Florida State",
+                "49–34"
+              ]
+            ]
+          }
+        },
+        {
+          "title": "Alabama — Coach Saint Nick",
+          "stats": [
+            [
+              "National Championships",
+              "3",
+              true
+            ],
+            [
+              "National Championship Record",
+              "3–0"
+            ],
+            [
+              "Combined Championship-Season Record",
+              "44–4"
+            ],
+            [
+              "Longest Championship Streak",
+              "3"
+            ],
+            [
+              "Season 6 Preseason Ranking",
+              "No. 1"
+            ]
+          ]
+        },
+        {
+          "title": "Maryland — Coach Alex Chang",
+          "stats": [
+            [
+              "National Championships",
+              "2",
+              true
+            ],
+            [
+              "National Championship Record",
+              "2–0"
+            ],
+            [
+              "Combined Championship-Season Record",
+              "28–6"
+            ],
+            [
+              "Active Championship Streak",
+              "2"
+            ],
+            [
+              "Season 6 Preseason Ranking",
+              "No. 3"
+            ]
+          ]
+        },
+        {
+          "p": "Alabama established the blueprint for sustained dominance."
+        },
+        {
+          "p": "Maryland is now threatening to match it."
+        },
+        {
+          "p": "Should Coach Chang secure another championship, Maryland would tie Alabama’s record of three consecutive national titles, creating a legitimate debate over which dynasty deserves to be recognized as the greatest in BLAM history."
+        },
+        {
+          "p": "But will Alabama allow history to repeat itself?",
+          "lead": true
+        },
+        {
+          "h": "The Preseason Top 25",
+          "icon": "📊"
+        },
+        {
+          "p": "The first rankings of Season 6 have arrived, and the national championship conversation is officially underway.",
+          "lead": true
+        },
+        {
+          "table": {
+            "cols": [
+              "Rank",
+              "Program"
+            ],
+            "rows": [
+              [
+                "1",
+                "Alabama"
+              ],
+              [
+                "2",
+                "TCU"
+              ],
+              [
+                "3",
+                "Maryland"
+              ],
+              [
+                "4",
+                "Florida State"
+              ],
+              [
+                "5",
+                "Oregon"
+              ],
+              [
+                "6",
+                "LSU"
+              ],
+              [
+                "7",
+                "Georgia"
+              ],
+              [
+                "8",
+                "USC"
+              ],
+              [
+                "9",
+                "Clemson"
+              ],
+              [
+                "10",
+                "Ohio State"
+              ],
+              [
+                "11",
+                "Florida"
+              ],
+              [
+                "12",
+                "West Virginia"
+              ],
+              [
+                "13",
+                "Stanford"
+              ],
+              [
+                "14",
+                "Indiana"
+              ],
+              [
+                "15",
+                "Nebraska"
+              ],
+              [
+                "16",
+                "Illinois"
+              ],
+              [
+                "17",
+                "Oklahoma"
+              ],
+              [
+                "18",
+                "Virginia Tech"
+              ],
+              [
+                "19",
+                "South Carolina"
+              ],
+              [
+                "20",
+                "USF"
+              ],
+              [
+                "21",
+                "Michigan State"
+              ],
+              [
+                "22",
+                "Houston"
+              ],
+              [
+                "23",
+                "Mississippi State"
+              ],
+              [
+                "24",
+                "Tulsa"
+              ],
+              [
+                "25",
+                "Boise State"
+              ]
+            ]
+          }
+        },
+        {
+          "h": "The National Championship Contenders",
+          "icon": "🏆"
+        },
+        {
+          "h3": "No. 1 Alabama — The Empire Strikes Back"
+        },
+        {
+          "p": "The most decorated program in BLAM history returns to the top of the preseason rankings."
+        },
+        {
+          "p": "After watching Maryland capture consecutive championships, Coach Saint Nick enters Season 6 with an opportunity to restore Alabama’s championship dominance."
+        },
+        {
+          "p": "The Crimson Tide may no longer be the defending champions, but their championship pedigree remains unmatched."
+        },
+        {
+          "h3": "No. 2 TCU — Unfinished Business"
+        },
+        {
+          "p": "Two national championship appearances. Two heartbreaking defeats."
+        },
+        {
+          "p": "TCU has reached the championship stage against both of BLAM’s reigning dynasties but has yet to capture the ultimate prize."
+        },
+        {
+          "p": "Entering Season 6 ranked second, the Horned Frogs have another opportunity to rewrite their championship history."
+        },
+        {
+          "p": "Is this finally the year TCU breaks through?"
+        },
+        {
+          "h3": "No. 3 Maryland — Respect the Crown"
+        },
+        {
+          "p": "What more does Maryland need to prove?"
+        },
+        {
+          "p": "The Terrapins have won consecutive national championships, yet two programs sit ahead of them in the preseason rankings."
+        },
+        {
+          "p": "Coach Alex Chang has an opportunity to turn that perceived disrespect into motivation."
+        },
+        {
+          "p": "A third consecutive championship would elevate Maryland from defending champion to one of the defining dynasties in BLAM history."
+        },
+        {
+          "h3": "No. 4 Florida State — The Redemption Tour"
+        },
+        {
+          "p": "The Seminoles came within one victory of a national championship last season before falling to Maryland."
+        },
+        {
+          "p": "Now, Florida State enters Season 6 ranked fourth, positioning itself for another championship pursuit."
+        },
+        {
+          "p": "The question is whether the Seminoles can take that final step."
+        },
+        {
+          "h3": "No. 5 Oregon — The Price of Greatness"
+        },
+        {
+          "p": "No program has invested more NIL resources into its roster than Oregon."
+        },
+        {
+          "p": "The Ducks enter the season with the nation’s fifth-ranked team and the largest NIL expenditure."
+        },
+        {
+          "p": "The investment has been made. Now comes the expectation of results."
+        },
+        {
+          "p": "Anything short of a serious championship run could leave questions surrounding the return on that investment."
+        },
+        {
+          "h": "The Heisman Watch: A New King Will Rise",
+          "icon": "🏅"
+        },
+        {
+          "p": "The race for college football’s most prestigious individual award is officially underway.",
+          "lead": true
+        },
+        {
+          "p": "Before a single game has been played, four candidates have emerged at the forefront of the preseason Heisman conversation."
+        },
+        {
+          "table": {
+            "cols": [
+              "Rank",
+              "Player",
+              "University"
+            ],
+            "rows": [
+              [
+                "1",
+                "D. Trufant",
+                "Washington"
+              ],
+              [
+                "2",
+                "J. Winovich",
+                "USC"
+              ],
+              [
+                "3",
+                "Q. Newson",
+                "Indiana"
+              ],
+              [
+                "4",
+                "T. Copper",
+                "Clemson"
+              ]
+            ]
+          }
+        },
+        {
+          "h3": "D. Trufant — Washington"
+        },
+        {
+          "p": "Washington’s Trufant enters Season 6 as the early Heisman favorite."
+        },
+        {
+          "p": "Interestingly, the Huskies are absent from the preseason Top 25, creating one of the most intriguing individual storylines entering the season."
+        },
+        {
+          "p": "Can the nation’s leading Heisman candidate carry Washington into national relevance?"
+        },
+        {
+          "h3": "J. Winovich — USC"
+        },
+        {
+          "p": "With USC entering the season ranked eighth, Winovich has an opportunity to compete for individual recognition while helping the Trojans pursue a national championship."
+        },
+        {
+          "h3": "Q. Newson — Indiana"
+        },
+        {
+          "p": "Indiana enters the season ranked 14th, and Newson could become a central figure in the Hoosiers’ pursuit of national recognition."
+        },
+        {
+          "h3": "T. Copper — Clemson"
+        },
+        {
+          "p": "With Clemson opening the season ranked ninth, Copper has an opportunity to emerge as one of college football’s biggest stars while helping the Tigers contend for postseason success."
+        },
+        {
+          "pull": "The preseason Heisman rankings are only the beginning.",
+          "pull2": "One breakout performance can change everything."
+        },
+        {
+          "h": "The NIL Wars: College Football’s Financial Arms Race",
+          "icon": "💰"
+        },
+        {
+          "p": "Recruiting is no longer simply about tradition, facilities, coaching prestige and championship history.",
+          "lead": true
+        },
+        {
+          "p": "Resources matter."
+        },
+        {
+          "p": "And entering Season 6, some programs are spending significantly more than others in pursuit of greatness."
+        },
+        {
+          "h3": "The Top 12 NIL Spenders"
+        },
+        {
+          "table": {
+            "cols": [
+              "Rank",
+              "Program",
+              "NIL Spent",
+              "Preseason Rank"
+            ],
+            "rows": [
+              [
+                "1",
+                "Oregon",
+                "10,457",
+                "5"
+              ],
+              [
+                "2",
+                "LSU",
+                "9,700",
+                "6"
+              ],
+              [
+                "3",
+                "Georgia",
+                "9,505",
+                "7"
+              ],
+              [
+                "4",
+                "USC",
+                "9,465",
+                "8"
+              ],
+              [
+                "5",
+                "Clemson",
+                "8,935",
+                "9"
+              ],
+              [
+                "6",
+                "Oklahoma",
+                "8,620",
+                "17"
+              ],
+              [
+                "7",
+                "TCU",
+                "8,160",
+                "2"
+              ],
+              [
+                "8",
+                "Indiana",
+                "8,065",
+                "14"
+              ],
+              [
+                "9",
+                "Alabama",
+                "7,860",
+                "1"
+              ],
+              [
+                "10",
+                "Ole Miss",
+                "7,790",
+                "NR"
+              ],
+              [
+                "11",
+                "Miami",
+                "7,395",
+                "NR"
+              ],
+              [
+                "12",
+                "Florida",
+                "7,350",
+                "11"
+              ]
+            ]
+          }
+        },
+        {
+          "note": "Figures represent in-game NIL spending units."
+        },
+        {
+          "h3": "Oregon: The Financial Superpower"
+        },
+        {
+          "p": "Oregon leads the nation with 10,457 NIL units spent, including:"
+        },
+        {
+          "stats": [
+            [
+              "Defensive Line",
+              "2,715",
+              true
+            ],
+            [
+              "Offensive Line",
+              "2,210"
+            ],
+            [
+              "Defensive Backs",
+              "1,655"
+            ],
+            [
+              "Quarterbacks",
+              "1,383"
+            ]
+          ]
+        },
+        {
+          "p": "Approximately 47% of Oregon’s total NIL spending is concentrated along the offensive and defensive lines."
+        },
+        {
+          "p": "The Ducks are investing heavily in controlling the trenches."
+        },
+        {
+          "h3": "USC: Protecting the Investment"
+        },
+        {
+          "p": "USC has committed 2,865 NIL units to its offensive line, the highest offensive line expenditure among the 12 programs featured."
+        },
+        {
+          "p": "With a preseason Heisman candidate and a Top 10 ranking, the Trojans appear positioned to make their offensive investment count."
+        },
+        {
+          "h3": "Clemson: Building a No-Fly Zone"
+        },
+        {
+          "p": "Clemson has invested 2,600 NIL units into its defensive backs, the largest secondary expenditure among the featured programs."
+        },
+        {
+          "p": "Opposing quarterbacks may want to take notice."
+        },
+        {
+          "h3": "Alabama: Championship Efficiency"
+        },
+        {
+          "p": "Despite entering the season ranked No. 1, Alabama ranks ninth in NIL spending."
+        },
+        {
+          "p": "The Crimson Tide have spent 2,597 fewer NIL units than Oregon while securing the nation’s top preseason ranking."
+        },
+        {
+          "h3": "Maryland: Winning Without Leading the Spending Race"
+        },
+        {
+          "p": "Perhaps the most fascinating observation is the absence of Maryland from the Top 12 NIL spending rankings."
+        },
+        {
+          "p": "The two-time defending national champions continue to demonstrate that the largest financial investment does not automatically translate into the greatest championship success."
+        },
+        {
+          "p": "Meanwhile, Ole Miss and Miami both rank among the Top 12 NIL spenders despite entering the season unranked."
+        },
+        {
+          "pull": "Money can help assemble a roster.",
+          "pull2": "Coaching, execution and development determine what that roster becomes."
+        },
+        {
+          "h": "Recruiting Wars: The Next Generation",
+          "icon": "⭐"
+        },
+        {
+          "p": "While established stars prepare to compete for championships and individual awards, the next generation of college football talent is already attracting national attention.",
+          "lead": true
+        },
+        {
+          "p": "The Season 6 recruiting class features an impressive collection of five-star prospects, with quarterbacks occupying three of the top five national recruiting positions."
+        },
+        {
+          "h3": "The Nation’s Top Nine High School Prospects"
+        },
+        {
+          "table": {
+            "cols": [
+              "Rank",
+              "Prospect",
+              "Position",
+              "State",
+              "NIL"
+            ],
+            "rows": [
+              [
+                "1",
+                "David Moffett",
+                "QB",
+                "WA",
+                "140"
+              ],
+              [
+                "2",
+                "M. Gold",
+                "QB",
+                "TX",
+                "140"
+              ],
+              [
+                "3",
+                "J. Mills",
+                "MIKE",
+                "SC",
+                "145"
+              ],
+              [
+                "4",
+                "D. Roach",
+                "WR",
+                "TX",
+                "115"
+              ],
+              [
+                "5",
+                "M. Keke",
+                "QB",
+                "CT",
+                "155"
+              ],
+              [
+                "6",
+                "P. Keyek",
+                "CB",
+                "FL",
+                "125"
+              ],
+              [
+                "7",
+                "K. Thorpe",
+                "WR",
+                "AZ",
+                "115"
+              ],
+              [
+                "8",
+                "B. Rivero",
+                "LEDG",
+                "MD",
+                "135"
+              ],
+              [
+                "9",
+                "G. Vincent",
+                "WILL",
+                "PA",
+                "120"
+              ]
+            ]
+          }
+        },
+        {
+          "note": "All nine prospects carry five-star recruiting ratings."
+        },
+        {
+          "h3": "Prospect Spotlight: David Moffett"
+        },
+        {
+          "table": {
+            "cols": [
+              "David Moffett",
+              ""
+            ],
+            "rows": [
+              [
+                "National Ranking",
+                "No. 1"
+              ],
+              [
+                "Position",
+                "Quarterback"
+              ],
+              [
+                "Hometown",
+                "Graham, Washington"
+              ],
+              [
+                "Height",
+                "6-foot-5"
+              ],
+              [
+                "Weight",
+                "201 pounds"
+              ],
+              [
+                "Archetype",
+                "Dual Threat"
+              ],
+              [
+                "NIL",
+                "140"
+              ],
+              [
+                "Dealbreaker",
+                "Pro Potential"
+              ]
+            ]
+          }
+        },
+        {
+          "p": "Standing 6-foot-5, David Moffett possesses the size and dual-threat profile that could make him a future franchise quarterback at the collegiate level."
+        },
+        {
+          "p": "As the nation’s No. 1 overall prospect, Moffett could become one of the most sought-after recruits in the country."
+        },
+        {
+          "p": "His emphasis on professional potential could give programs with established player development and NFL pipelines an advantage in the recruiting battle."
+        },
+        {
+          "p": "Which program will land the nation’s top prospect?",
+          "lead": true
+        },
+        {
+          "h3": "The Quarterback Gold Rush"
+        },
+        {
+          "p": "With David Moffett, M. Gold and M. Keke occupying three of the nation’s top five recruiting positions, quarterback-needy programs have an extraordinary opportunity to secure their future."
+        },
+        {
+          "p": "Meanwhile, elite defensive prospects such as J. Mills, P. Keyek, B. Rivero and G. Vincent could become foundational pieces for programs looking to establish championship-caliber defenses."
+        },
+        {
+          "p": "The recruiting battles of today could determine the national champions of tomorrow."
+        },
+        {
+          "h": "The Sleepers: Programs That Could Disrupt the Establishment",
+          "icon": "👀"
+        },
+        {
+          "p": "Not every championship contender begins the season inside the Top 5.",
+          "lead": true
+        },
+        {
+          "p": "Several programs deserve attention as potential disruptors."
+        },
+        {
+          "item": "No. 8 USC",
+          "p": "A preseason Heisman candidate, significant NIL investment and a Top 10 ranking make the Trojans an intriguing championship contender."
+        },
+        {
+          "item": "No. 9 Clemson",
+          "p": "A Heisman candidate and a substantial investment in the defensive secondary could make Clemson a difficult opponent."
+        },
+        {
+          "item": "No. 12 West Virginia",
+          "p": "The Mountaineers enter the season just outside the Top 10 with an opportunity to climb into the championship conversation."
+        },
+        {
+          "item": "No. 14 Indiana",
+          "p": "A preseason Heisman candidate and the eighth-largest NIL expenditure give the Hoosiers reasons for optimism."
+        },
+        {
+          "item": "No. 17 Oklahoma",
+          "p": "The Sooners rank sixth in NIL spending but only 17th in the preseason rankings. Can their investment produce a breakthrough season?"
+        },
+        {
+          "item": "No. 18 Virginia Tech",
+          "p": "Under Coach Michael Vick, the Hokies enter Season 6 with a national ranking and an opportunity to disrupt the established championship hierarchy."
+        },
+        {
+          "item": "Unranked Washington",
+          "p": "The nation’s early Heisman favorite resides in Seattle. Could individual brilliance translate into unexpected team success?"
+        },
+        {
+          "h": "The Seven Biggest Questions Entering Season 6",
+          "icon": "❓"
+        },
+        {
+          "item": "1. Can Maryland complete the three-peat?",
+          "p": "A third consecutive national championship would match Alabama’s historic championship streak."
+        },
+        {
+          "item": "2. Can Alabama reclaim its throne?",
+          "p": "The Crimson Tide enter the season ranked first, but they haven’t won a national championship since 2028."
+        },
+        {
+          "item": "3. Will TCU finally capture its first national championship?",
+          "p": "The Horned Frogs have experienced championship heartbreak twice. Is Season 6 their moment?"
+        },
+        {
+          "item": "4. Will Oregon’s unprecedented spending among the featured teams produce championship results?",
+          "p": "The Ducks lead the nation in NIL expenditure. Expectations will follow."
+        },
+        {
+          "item": "5. Can Florida State complete its redemption tour?",
+          "p": "After falling short in the previous national championship, the Seminoles have an opportunity to return to the biggest stage."
+        },
+        {
+          "item": "6. Who will emerge as the next Heisman Trophy winner?",
+          "p": "Will one of the preseason favorites capture the award, or will an unexpected superstar emerge?"
+        },
+        {
+          "item": "7. Will a third program finally win a BLAM national championship?",
+          "p": "Through five seasons, Alabama and Maryland have monopolized the national championship. Will Season 6 finally break that cycle?"
+        },
+        {
+          "h": "BLAM News Editorial: The Most Important Season Yet?",
+          "icon": "📰"
+        },
+        {
+          "p": "Season 6 represents more than another opportunity to compete for a national championship.",
+          "lead": true
+        },
+        {
+          "p": "It represents a potential turning point in league history."
+        },
+        {
+          "p": "Alabama is fighting to restore its empire."
+        },
+        {
+          "p": "Maryland is fighting to establish a dynasty equal to Alabama’s."
+        },
+        {
+          "p": "TCU is fighting to overcome championship heartbreak."
+        },
+        {
+          "p": "Florida State is fighting for redemption."
+        },
+        {
+          "p": "Oregon is fighting to justify its investment."
+        },
+        {
+          "p": "And dozens of other programs are fighting to prove that BLAM belongs to more than two universities."
+        },
+        {
+          "p": "The rankings will change. The Heisman favorites will rise and fall. Recruiting battles will be won and lost. Coaches will face pressure. Rivalries will intensify. Legacies will be defined."
+        },
+        {
+          "p": "But when the dust settles, only one program will stand above the rest."
+        },
+        {
+          "pull": "Maryland wears the crown. Alabama wants it back. Everyone else wants to steal it.",
+          "pull2": "The battle for the throne begins now."
+        },
+        {
+          "p": "Welcome to Season 6. Welcome to BLAM."
+        },
+        {
+          "sign": "BLAM NEWS — Where Dynasties Are Built, Rivalries Are Born, and Legends Are Made."
+        }
+      ]
+    },
+    {
       "id": "the-future-is-now",
       "edition": "Issue 5",
       "kicker": "All-American Special Edition",
