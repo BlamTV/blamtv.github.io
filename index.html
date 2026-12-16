@@ -2323,24 +2323,22 @@ footer .lines { display: grid; gap: 6px; flex: 1; min-width: 0 }
     if (commentsOn()) { const slot = app.querySelector('.comments-slot'); if (slot) mountRoom(slot, slot.dataset.room, { title: 'Comments', compact: true }); }
   }
 
-  async function init() {
-    const archSeason = (location.search.match(/[?&]season=(\d{1,3})(?:&|$)/) || [])[1];
-    const base = archSeason ? `data/archive/season-${archSeason}/` : 'data/';
-    try { L = await getJSON(base + 'league.json'); }
-    catch (e) { app.innerHTML = archSeason ? `<div class="empty-state"><b>No archive for Season ${esc(archSeason)}</b><a href="./">Back to the current season</a></div>` : `<div class="empty-state"><b>Setup file missing</b>The site couldn't load data/league.json.</div>`; return; }
-    try { D = await getJSON(base + 'videos.json'); } catch (e) { D = {}; }
-    try { SYNC = archSeason ? {} : await getJSON('data/sync.json'); } catch (e) { SYNC = {}; }      // where each replay's game kicks off (seconds into the video), from the film reads
-    if (archSeason) {
-      D.live = [];
-      document.body.classList.add('archive');
-      document.querySelector('header.top').insertAdjacentHTML('afterend', `<div class="arch-bar" role="status"><div class="wrap"><b>Season ${esc(L.season)} archive</b><span>${esc(L.game || '')} · final results, frozen ${esc(fmtDate(L.archived || D.archived || ''))}</span><a href="./">Back to the current season →</a></div></div>`);
-    }
-    getJSON('data/archive/index.json').then(ix => {
-      const list = (ix.seasons || []).filter(x => String(x.season) !== String(archSeason || '') && x.season !== (archSeason ? null : L.season));
-      if (!list.length) return;
-      document.querySelector('footer .lines').insertAdjacentHTML('beforeend', `<span class="arch-links">Past seasons: ${list.map(x => `<a href="./?season=${encodeURIComponent(x.season)}">${esc(x.label)}${x.champion ? ' · champion ' + esc(x.champion) : ''}</a>`).join(' · ')}</span>`);
-    }).catch(() => {});
+  // The stream list: data/videos.json from the site's own job (GitHub runs it on its timer, which can lag for hours), or the newer copy
+  // Hamma posts to the app every 10 minutes (public_site_videos). Whichever was made last wins.
+  async function siteVideos() {
+    try {
+      const r = await fetch(GNS.url + '/rest/v1/rpc/public_site_videos', { method: 'POST', cache: 'no-store', signal: AbortSignal.timeout(8000), headers: { apikey: GNS.key, Authorization: 'Bearer ' + GNS.key, 'Content-Type': 'application/json' }, body: JSON.stringify({ p_slug: GNS.slug }) });
+      const d = r.ok ? await r.json() : null;
+      return d && Array.isArray(d.videos) && d.videos.length && d.members && !isNaN(Date.parse(d.updated)) ? d : null;
+    } catch (e) { return null; }
+  }
+  let RAW = null;          // the stream list as loaded, before the page sorts it, so a newer one can be compared
+  function useVideos(raw) {
+    RAW = raw; D = JSON.parse(JSON.stringify(raw));
+    for (const k of Object.keys(members)) delete members[k];
+    for (const k of Object.keys(bySlug)) delete bySlug[k];
     D.videos = D.videos || []; D.live = D.live || []; D.members = D.members || {};
+    if (document.body.classList.contains('archive')) D.live = [];
     // Only BLAM-titled streams count as league live (banner, matchups, LIVE tags); the rest go to BlamCity
     const must = (L.titleMustIncludeAny || []).map(s => String(s).toLowerCase()).filter(Boolean);
     const isBlam = t => !must.length || must.some(k => String(t || '').toLowerCase().includes(k));
@@ -2360,7 +2358,7 @@ footer .lines { display: grid; gap: 6px; flex: 1; min-width: 0 }
     };
     D.cityLive = D.live.filter(s => !liveOk(s) && !paired(s)); D.live = D.live.filter(s => liveOk(s) || paired(s));
     const cityTab = document.getElementById('nav-city');
-    if (cityTab && D.cityLive.length) { cityTab.classList.add('hot'); cityTab.title = `${D.cityLive.length} live in BlamCity`; cityTab.insertAdjacentHTML('beforeend', '<span class="streetz">StreetzActive</span>'); }
+    if (cityTab) { cityTab.classList.toggle('hot', !!D.cityLive.length); cityTab.title = D.cityLive.length ? `${D.cityLive.length} live in BlamCity` : ''; const sp = cityTab.querySelector('.streetz'); if (D.cityLive.length && !sp) cityTab.insertAdjacentHTML('beforeend', '<span class="streetz">StreetzActive</span>'); else if (!D.cityLive.length && sp) sp.remove(); }
     for (const mm of L.members) {
       const k = mm.twitch.toLowerCase(), info = D.members[k] || {};
       members[k] = { ...mm, login: k, display: mm.coachName || info.display || mm.twitch, twitchName: info.display || mm.twitch, avatar: mm.logo || info.avatar || null, ink: inkFor(mm.color), count: 0 };
@@ -2368,9 +2366,33 @@ footer .lines { display: grid; gap: 6px; flex: 1; min-width: 0 }
     }
     for (const v of D.videos) v.login = String(v.login).toLowerCase(), members[v.login] && members[v.login].count++;
     pairUp();
+    const fu = document.getElementById('foot-updated'); if (fu) fu.textContent = D.updated ? `Updated ${ago(D.updated)}` : (D.sample ? 'Sample data' : 'Waiting for first Twitch update');
+  }
+  async function loadNewerVideos() {          // a newer list from Hamma: true when the page took it
+    const d = await siteVideos();
+    if (!d || !RAW || Date.parse(d.updated) <= Date.parse(RAW.updated || 0)) return false;
+    useVideos(d); return true;
+  }
+  async function init() {
+    const archSeason = (location.search.match(/[?&]season=(\d{1,3})(?:&|$)/) || [])[1];
+    const base = archSeason ? `data/archive/season-${archSeason}/` : 'data/';
+    try { L = await getJSON(base + 'league.json'); }
+    catch (e) { app.innerHTML = archSeason ? `<div class="empty-state"><b>No archive for Season ${esc(archSeason)}</b><a href="./">Back to the current season</a></div>` : `<div class="empty-state"><b>Setup file missing</b>The site couldn't load data/league.json.</div>`; return; }
+    try { D = await getJSON(base + 'videos.json'); } catch (e) { D = {}; }
+    if (!archSeason) { const d = await siteVideos(); if (d && Date.parse(d.updated) > Date.parse(D.updated || 0)) D = d; }
+    try { SYNC = archSeason ? {} : await getJSON('data/sync.json'); } catch (e) { SYNC = {}; }      // where each replay's game kicks off (seconds into the video), from the film reads
+    if (archSeason) {
+      document.body.classList.add('archive');
+      document.querySelector('header.top').insertAdjacentHTML('afterend', `<div class="arch-bar" role="status"><div class="wrap"><b>Season ${esc(L.season)} archive</b><span>${esc(L.game || '')} · final results, frozen ${esc(fmtDate(L.archived || D.archived || ''))}</span><a href="./">Back to the current season →</a></div></div>`);
+    }
+    getJSON('data/archive/index.json').then(ix => {
+      const list = (ix.seasons || []).filter(x => String(x.season) !== String(archSeason || '') && x.season !== (archSeason ? null : L.season));
+      if (!list.length) return;
+      document.querySelector('footer .lines').insertAdjacentHTML('beforeend', `<span class="arch-links">Past seasons: ${list.map(x => `<a href="./?season=${encodeURIComponent(x.season)}">${esc(x.label)}${x.champion ? ' · champion ' + esc(x.champion) : ''}</a>`).join(' · ')}</span>`);
+    }).catch(() => {});
+    useVideos(D);
     document.getElementById('season-tag').textContent = `${L.name} · Season ${L.season}`;
     document.getElementById('foot-league').textContent = `${L.name} · ${L.game} dynasty · ${L.members.length} coaches`;
-    document.getElementById('foot-updated').textContent = D.updated ? `Updated ${ago(D.updated)}` : (D.sample ? 'Sample data' : 'Waiting for first Twitch update');
     if (chatOn()) document.getElementById('nav-chat').hidden = false;
     if (/[?&]code=/.test(location.search)) {
       try { await supa(); const back = sessionStorage.getItem('btv-return') || '#chat'; history.replaceState(null, '', location.pathname + back); } catch (e) { console.error('sign-in return failed', e); }
@@ -2379,7 +2401,7 @@ footer .lines { display: grid; gap: 6px; flex: 1; min-width: 0 }
     startStats();
     addEventListener('hashchange', render);
     if (!archSeason) {          // game times from the app: now, then every five minutes. The page is redrawn only when a time changed and matchups are on screen.
-      const tick = () => Promise.all([loadGameTimes(), loadLeagueLive(), loadYoutubeFilm()]).then(ch => { if (ch.some(Boolean) && (app.querySelector('.mu-list') || (ch[1] && /^#?(home)?$/.test(location.hash)))) render(); });
+      const tick = () => Promise.all([loadGameTimes(), loadLeagueLive(), loadYoutubeFilm(), loadNewerVideos()]).then(ch => { if ((ch[3] && !/^#v-/.test(location.hash)) || (ch.some(Boolean) && (app.querySelector('.mu-list') || (ch[1] && /^#?(home)?$/.test(location.hash))))) render(); });
       tick(); setInterval(tick, 5 * 60e3);
     } else loadYoutubeFilm().then(ch => { if (ch && app.querySelector('.mu-list')) render(); });          // a past season: its film on YouTube is the one thing still read live
   }
