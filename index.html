@@ -739,6 +739,18 @@ footer .lines { display: grid; gap: 6px; flex: 1; min-width: 0 }
 .promo-ad .promo-snd:hover { background: #f3b234; color: #14100a }
 .promo-ad .promo-cap { padding: 10px 14px; background: #0b0b0d; color: #e9eef3; font: 600 14px/1.35 system-ui, sans-serif }
 .promo-ad .promo-cap b { color: #f3b234 }
+.mag-ad { max-width: 860px; margin: 14px auto 18px }
+.mag-ad:empty { display: none }
+.mag-ad-in { display: grid; grid-template-columns: minmax(150px, 34%) 1fr; border-radius: 14px; overflow: hidden; background: #0b0b0d; border: 1px solid rgba(243,178,52,.45); box-shadow: 0 10px 30px rgba(0,0,0,.35); color: #e9eef3; text-decoration: none }
+.mag-ad-in img { display: block; width: 100%; height: 100%; object-fit: cover; aspect-ratio: 900 / 985 }
+.mag-ad-txt { position: relative; display: flex; flex-direction: column; justify-content: center; gap: 10px; padding: 52px 24px 24px }
+.mag-ad-txt .promo-tag { position: absolute; left: 24px; top: 18px; padding: 5px 10px; border-radius: 999px; background: rgba(243,178,52,.15); color: #f3b234; font: 800 11px/1 system-ui, sans-serif; letter-spacing: .14em; text-transform: uppercase }
+.mag-ad-txt small { color: #f3b234; font: 800 11px/1.3 system-ui, sans-serif; letter-spacing: .12em; text-transform: uppercase }
+.mag-ad-txt h2 { margin: 0; font: 900 clamp(24px, 4vw, 40px)/1.02 var(--display, system-ui), sans-serif; text-transform: uppercase; color: #fff }
+.mag-ad-txt p { margin: 0; color: #c9d1da; font: 500 15px/1.45 system-ui, sans-serif }
+.mag-ad-txt b { color: #f3b234; font: 800 14px/1 system-ui, sans-serif }
+.mag-ad-in:hover h2 { color: #f3b234 }
+@media (max-width: 560px) { .mag-ad-in { grid-template-columns: 1fr } .mag-ad-in img { aspect-ratio: auto; max-height: 420px; object-position: top } .mag-ad-txt { padding: 44px 18px 18px } .mag-ad-txt .promo-tag { left: 18px; top: 14px } }
 .show-list { display: grid; gap: 22px; margin: 8px 0 26px; max-width: 900px }
 .show { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; overflow: hidden }
 .show video { display: block; width: 100%; aspect-ratio: 16 / 9; background: #000 }
@@ -1134,6 +1146,16 @@ footer .lines { display: grid; gap: 6px; flex: 1; min-width: 0 }
     const f = 'vid/buckie-int-alabama';
     return `<section class="promo-ad" aria-label="Buckie Sands interview"><video src="${f}.mp4?v=1" poster="${f}.jpg?v=1" controls playsinline preload="none"></video><span class="promo-tag">New interview</span><div class="promo-cap"><b>Buckie Sands, One on One with Coach Saint Nick</b> · Alabama's coach on the No. 1 seed, the Maryland rematch, and what he's got to say to Mikey. <a href="#buckie">All interviews &rarr;</a></div></section>`;
   }
+  function magAd() {            // The newest BLAM Magazine issue on the front page (founder, Dec 16: replaces the Buckie interview and Mikey's video there). Reads data/magazine.json; the first issue is the newest.
+    if (document.body.classList.contains('archive')) return '';
+    return '<section class="mag-ad" id="mag-ad" aria-label="BLAM Magazine, newest issue"></section>';
+  }
+  async function fillMagAd() {
+    const box = document.getElementById('mag-ad'); if (!box) return;
+    try { if (!MAG) MAG = await getJSON('data/magazine.json'); } catch (e) { box.remove(); return; }
+    const a = (MAG && MAG.issues || [])[0]; if (!a || !box.isConnected) { box.remove(); return; }
+    box.innerHTML = `<a class="mag-ad-in" href="#mag-${esc(a.id)}">${a.cover ? `<img src="${esc(a.cover)}" alt="${esc(a.coverAlt || '')}" loading="lazy">` : ''}<div class="mag-ad-txt"><span class="promo-tag">New issue</span><small>BLAM Magazine · ${esc(a.edition || '')}${a.kicker ? ' · ' + esc(a.kicker) : ''}</small><h2>${esc(a.title)}</h2>${a.dek ? `<p>${esc(a.dek)}</p>` : ''}<b>Read the issue &rarr;</b></div></a>`;
+  }
   function initPromo() {
     const v = document.getElementById('promo-vid'), b = document.getElementById('promo-snd');
     if (!v || !b) return;
@@ -1164,7 +1186,7 @@ footer .lines { display: grid; gap: 6px; flex: 1; min-width: 0 }
       return `<a href="#week-${w}" class="${n ? '' : 'empty'}" ${w === wk ? 'aria-current="page"' : ''}><small>${e && (e.chip || e.label) ? esc(e.chip || e.label) : 'Week'}</small><b>${e && e.label && !e.chip ? '' : w}</b><i>${n}</i></a>`;
     }).join('') + (unsorted ? `<a href="#unsorted" ${wk === null ? 'aria-current="page"' : ''}><small>Other</small><b>…</b><i>${unsorted}</i></a>` : '');
     const start = (L.weeks || []).find(x => x.season === L.season && x.week === wk);
-    app.innerHTML = `${banner()}${liveStrip()}${interviewAd()}${promoAd()}${vbHero('vb-home', 'vid/weeks-banner.mp4?v=2', `Blam League · Season ${esc(L.season)}`, 'Game<span>day</span>', 'Every game. Every sideline.', '50% 80%')}
+    app.innerHTML = `${banner()}${liveStrip()}${magAd()}${vbHero('vb-home', 'vid/weeks-banner.mp4?v=2', `Blam League · Season ${esc(L.season)}`, 'Game<span>day</span>', 'Every game. Every sideline.', '50% 80%')}
       <div class="weekhead"><div><h1>${weeks.length ? esc(weekLabel(L.season, wk)) : 'Season ' + esc(L.season)}</h1>
         <p>${weeks.length ? 'Season ' + L.season + (start ? ' · advanced ' + esc(fmtDate(start.start)) : '') : 'Schedule coming soon · latest streams below'}</p></div>
         <span class="count">${list.length} stream${list.length === 1 ? '' : 's'}</span></div>
@@ -2297,7 +2319,7 @@ footer .lines { display: grid; gap: 6px; flex: 1; min-width: 0 }
     if (lastHash !== null && lastHash !== h) window.scrollTo(0, 0);
     lastHash = h;
     countPlay(h);
-    initPromo();
+    initPromo(); fillMagAd();
     if (commentsOn()) { const slot = app.querySelector('.comments-slot'); if (slot) mountRoom(slot, slot.dataset.room, { title: 'Comments', compact: true }); }
   }
 
