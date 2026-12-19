@@ -232,7 +232,7 @@
   "members": [
     { "twitch": "papitalabi123", "school": "Florida", "abbr": "UF", "color": "#0021A5", "logo": "img/teams/florida.webp" },
     { "twitch": "kingruthless1", "school": "LSU", "abbr": "LSU", "color": "#461D7C", "logo": "img/teams/lsu.webp" },
-    { "twitch": "oldgkenny28", "school": "USF", "abbr": "USF", "color": "#006747", "aliases": ["South Florida"] },
+    { "twitch": "oldgkenny28", "school": "USF", "abbr": "USF", "color": "#006747", "aliases": ["South Florida"], "logo": "img/teams/usf.webp" },
     { "twitch": "dreday2603", "school": "Stanford", "abbr": "STAN", "color": "#8C1515", "logo": "img/teams/stanford.jpg" },
     { "twitch": "shuffleman88", "school": "Ole Miss", "abbr": "MISS", "color": "#CE1126", "logo": "img/teams/ole-miss.webp" },
     { "twitch": "dig9a", "school": "Clemson", "abbr": "CLEM", "color": "#F56600", "logo": "img/teams/clemson-tiger.webp" },
@@ -247,7 +247,7 @@
     { "twitch": "OletDoiTT", "school": "North Carolina", "abbr": "UNC", "color": "#7BAFD4", "logo": "img/teams/north-carolina.webp" },
     { "twitch": "Kanga103", "school": "Florida State", "abbr": "FSU", "color": "#782F40", "logo": "img/teams/florida-state.webp" },
     { "twitch": "PKSHADOWMAN", "school": "Virginia Tech", "abbr": "VT", "color": "#630031", "logo": "img/teams/virginia-tech.webp" },
-    { "twitch": "choward0823", "school": "Miami", "abbr": "MIA", "color": "#F47321" },
+    { "twitch": "choward0823", "school": "Miami", "abbr": "MIA", "color": "#F47321", "logo": "img/teams/miami.webp" },
     { "twitch": "Larrythgpn", "school": "Michigan", "abbr": "MICH", "color": "#00274C" },
     { "twitch": "tmac18225", "school": "Georgia", "abbr": "UGA", "color": "#BA0C2F", "logo": "img/teams/georgia.webp" },
     { "twitch": "RadiOActivWaste", "school": "Washington", "abbr": "UW", "color": "#4B2E83", "logo": "img/teams/washington.webp" },
