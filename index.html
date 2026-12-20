@@ -501,6 +501,7 @@ footer .wrap { padding-block: 24px 28px; display: flex; gap: 16px 32px; flex-wra
 footer .slogan { width: 200px; max-width: 100%; height: auto; filter: var(--logo-filter) }
 footer .lines { display: grid; gap: 6px; flex: 1; min-width: 0 }
 footer .foot-yt a { color: var(--accent); font-weight: 700 }
+.yt-row { margin: 0 0 18px }
 @media (prefers-reduced-motion: reduce) { * { transition: none !important } }
 /* BLAM Magazine */
 .mg-mast { position: relative; overflow: hidden; border-radius: calc(var(--r) + 6px); margin: 18px 0 8px; padding: 22px 28px 26px; color: #fff; text-align: center;
@@ -1189,6 +1190,7 @@ footer .foot-yt a { color: var(--accent); font-weight: 700 }
     }).join('') + (unsorted ? `<a href="#unsorted" ${wk === null ? 'aria-current="page"' : ''}><small>Other</small><b>…</b><i>${unsorted}</i></a>` : '');
     const start = (L.weeks || []).find(x => x.season === L.season && x.week === wk);
     app.innerHTML = `${banner()}${liveStrip()}${magAd()}${promoAd()}${vbHero('vb-home', 'vid/weeks-banner.mp4?v=2', `Blam League · Season ${esc(L.season)}`, 'Game<span>day</span>', 'Every game. Every sideline.', '50% 80%')}
+      <p class="yt-row"><a class="btn primary" href="https://www.youtube.com/@BLAMMEDIATELEVISION" target="_blank" rel="noopener">▶ Watch full games on YouTube ↗</a></p>
       <div class="weekhead"><div><h1>${weeks.length ? esc(weekLabel(L.season, wk)) : 'Season ' + esc(L.season)}</h1>
         <p>${weeks.length ? 'Season ' + L.season + (start ? ' · advanced ' + esc(fmtDate(start.start)) : '') : 'Schedule coming soon · latest streams below'}</p></div>
         <span class="count">${list.length} stream${list.length === 1 ? '' : 's'}</span></div>
