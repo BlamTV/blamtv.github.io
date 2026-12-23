@@ -1,6 +1,497 @@
 {
   "issues": [
     {
+      "id": "gatorgate",
+      "edition": "Issue 7",
+      "kicker": "Season 6 Investigative Special Edition",
+      "title": "Gatorgate: The Swamp Scandal",
+      "dek": "Three Seasons. One Quarterback. A League Demanding Answers.",
+      "author": "BLAM News Investigative Sports Staff",
+      "date": "2026-12-23T10:59:00-06:00",
+      "season": "2031 College Football Season",
+      "cover": "img/blam-news-issue-007.webp",
+      "coverAlt": "BLAM Magazine investigative special edition cover, Gatorgate: The Swamp Scandal. A courtroom with a judge at the BLAM Administration bench, Florida’s coach head-down at the defendant’s table, and the Ole Miss, Alabama and Louisville coaches standing around him holding evidence folders. Three seasons. One quarterback. A league demanding answers.",
+      "blocks": [
+        {
+          "p": "The State of BLAM v. Florida",
+          "lead": true
+        },
+        {
+          "h": "Welcome to Season 6",
+          "icon": "🏈"
+        },
+        {
+          "p": "Maryland entered Season 6 chasing history.",
+          "lead": true
+        },
+        {
+          "p": "Alabama entered seeking redemption."
+        },
+        {
+          "p": "TCU entered searching for its elusive national championship."
+        },
+        {
+          "p": "Florida, apparently, entered the courtroom."
+        },
+        {
+          "p": "What was supposed to be the beginning of another exciting season in the BLAM College Football League quickly transformed into one of the most heated administrative controversies in recent league history."
+        },
+        {
+          "p": "At the center of the storm sits the University of Florida, a quarterback, allegations of player manipulation, and a disciplinary debate that has divided coaches across the country."
+        },
+        {
+          "p": "The controversy has already earned an unofficial name."
+        },
+        {
+          "pull": "GATORGATE.",
+          "pull2": ""
+        },
+        {
+          "p": "And the season has barely begun."
+        },
+        {
+          "h": "The Allegations: What Happened in the Swamp?",
+          "icon": "🐊"
+        },
+        {
+          "p": "According to discussions within the league, Florida allegedly changed the archetypes of Dual Threat quarterbacks to Pocket Passers, allowing access to abilities associated with pocket-passing quarterbacks.",
+          "lead": true
+        },
+        {
+          "p": "The controversy intensified when league members alleged that these changes also removed certain attribute caps, potentially allowing player development beyond its intended limitations."
+        },
+        {
+          "p": "Under normal circumstances, recruiting an elite quarterback is considered a significant accomplishment."
+        },
+        {
+          "p": "Developing that quarterback into a superstar is even better."
+        },
+        {
+          "p": "But when that development allegedly involves manipulating the game’s mechanics outside the league’s established rules, the conversation changes dramatically."
+        },
+        {
+          "p": "What made the allegations particularly concerning was the reported duration of the quarterback’s involvement."
+        },
+        {
+          "p": "Alabama’s coaching staff raised that very issue during the initial discussions."
+        },
+        {
+          "box": "Alabama",
+          "p": "“When the punishment is being decided on can we take into account that this QB has been starting for 3 1/2 seasons as a ILLEGAL Player.”"
+        },
+        {
+          "p": "If substantiated, the allegations would extend well beyond a single game or recruiting cycle."
+        },
+        {
+          "p": "They could raise questions about multiple seasons of competition."
+        },
+        {
+          "h": "The Federal Government Has Entered the Chat",
+          "icon": "⚖️"
+        },
+        {
+          "p": "It did not take long for the administrative discussion to transform into what resembled a federal prosecution.",
+          "lead": true
+        },
+        {
+          "p": "Ole Miss delivered perhaps the most memorable statement of the afternoon."
+        },
+        {
+          "box": "Ole Miss",
+          "p": "“We are the Federal government, we have a 99.9% conviction rate. So dont play with us.”"
+        },
+        {
+          "p": "Suddenly, BLAM was no longer discussing recruiting boards, offensive schemes or preseason rankings."
+        },
+        {
+          "p": "The league was discussing charges, sentencing, previous offenses, plea agreements and rehabilitation."
+        },
+        {
+          "p": "Louisville called for the maximum punishment."
+        },
+        {
+          "p": "Alabama emphasized the duration of the alleged violation."
+        },
+        {
+          "p": "Oklahoma revealed that it had previously self-reported a questionable quarterback situation."
+        },
+        {
+          "p": "And coaches throughout the league gathered to witness the proceedings."
+        },
+        {
+          "p": "The Southeastern Conference may be known for its competitive football."
+        },
+        {
+          "p": "But on this particular afternoon, the SEC appeared to stand for something entirely different."
+        },
+        {
+          "pull": "Sentencing. Evidence. Convictions.",
+          "pull2": ""
+        },
+        {
+          "h": "The McGriff Exception",
+          "icon": "🎯"
+        },
+        {
+          "p": "As the investigation continued, another name emerged from the administrative proceedings.",
+          "lead": true
+        },
+        {
+          "p": "McGriff."
+        },
+        {
+          "p": "League administration announced that McGriff would be allowed to slide while discussions surrounding Florida’s final sentence continued."
+        },
+        {
+          "p": "The announcement added another layer to an already complicated situation."
+        },
+        {
+          "p": "It also prompted jokes surrounding what one league member described as the first player in BLAM history to receive a nerf."
+        },
+        {
+          "p": "The complete circumstances surrounding McGriff’s treatment remain unclear, but the episode has raised an interesting question about administrative discretion."
+        },
+        {
+          "p": "When should an individual player receive corrective action, and when should an entire program face disciplinary consequences?"
+        },
+        {
+          "p": "For now, McGriff has earned an unexpected place in the Gatorgate story."
+        },
+        {
+          "h": "The Sentencing Debate: Justice or Selective Enforcement?",
+          "icon": "🔨"
+        },
+        {
+          "p": "Perhaps the most significant development was not the original allegation, but the disagreement over how Florida should be punished.",
+          "lead": true
+        },
+        {
+          "p": "Indiana questioned whether the proposed punishment was consistent with previous disciplinary cases involving Washington and Texas."
+        },
+        {
+          "p": "Washington defended the distinction between its previous violation and Florida’s alleged actions."
+        },
+        {
+          "p": "According to Washington, its previous case involved an 80-overall defensive end, whereas Florida’s case involved a starting quarterback who allegedly benefited across multiple seasons."
+        },
+        {
+          "p": "Indiana, however, challenged that argument."
+        },
+        {
+          "box": "Indiana",
+          "p": "“The rule doesn’t say don’t illegally change good players positions.”"
+        },
+        {
+          "p": "That statement brought an important issue to the forefront."
+        },
+        {
+          "p": "Should punishment be determined solely by the rule that was violated?"
+        },
+        {
+          "p": "Or should administrators also consider the competitive impact, duration, intent and previous conduct associated with the violation?"
+        },
+        {
+          "p": "A quarterback touches the football on virtually every offensive snap."
+        },
+        {
+          "p": "A rotational defensive lineman may have significantly less influence over the outcome of a game."
+        },
+        {
+          "p": "But does that distinction justify a different sentence for violating the same rule?"
+        },
+        {
+          "p": "It is a question BLAM administration may need to address long after the Florida controversy concludes."
+        },
+        {
+          "h": "The Plea Deal That Never Was",
+          "icon": "📝"
+        },
+        {
+          "p": "At approximately 6:09 PM, the controversy took another dramatic turn.",
+          "lead": true
+        },
+        {
+          "p": "League administration announced that Florida had requested a new team."
+        },
+        {
+          "p": "A league-wide vote was proposed, presenting two possible outcomes:"
+        },
+        {
+          "item": "Option 1",
+          "p": "Florida remains at its current university and retains the existing disciplinary consequences."
+        },
+        {
+          "item": "Option 2",
+          "p": "Florida moves to a new university in exchange for reduced disciplinary consequences."
+        },
+        {
+          "p": "Administration announced that voting would close after receiving 17 votes."
+        },
+        {
+          "p": "Alabama suggested that moving Florida to a program rated three stars or below, accompanied by reduced punishment, could represent a fair compromise."
+        },
+        {
+          "p": "Louisville wanted a third option: a new school with the existing punishment intact."
+        },
+        {
+          "p": "Florida, however, had other plans."
+        },
+        {
+          "p": "After briefly considering the possibility of leaving Gainesville, the Gators reversed course."
+        },
+        {
+          "box": "Florida",
+          "p": "“I’ll just stay at Florida.”"
+        },
+        {
+          "p": "Minutes later, Florida made its position even clearer."
+        },
+        {
+          "box": "Florida",
+          "p": "“So I decline the plea.”"
+        },
+        {
+          "p": "The defendant had apparently walked out of negotiations."
+        },
+        {
+          "p": "The Gators were staying in Gainesville."
+        },
+        {
+          "p": "And the BLAM courthouse remained open for business."
+        },
+        {
+          "h": "Texas: The Rehabilitation Expert",
+          "icon": "🤘"
+        },
+        {
+          "p": "No courtroom drama would be complete without testimony from someone familiar with the disciplinary process.",
+          "lead": true
+        },
+        {
+          "p": "Enter Texas."
+        },
+        {
+          "p": "Having experienced previous league disciplinary action, the Longhorns offered a unique perspective on surviving punishment, rebuilding a program and enduring the inevitable jokes from opposing coaches."
+        },
+        {
+          "box": "Texas",
+          "p": "“Not everyone is built for recovery.”"
+        },
+        {
+          "p": "Texas later added:"
+        },
+        {
+          "box": "Texas",
+          "p": "“Gotta make it through rehab to recover.”"
+        },
+        {
+          "p": "For a brief moment, Texas appeared to transition from college football program to rehabilitation counselor."
+        },
+        {
+          "p": "The Longhorns also warned Florida about the difficulty of accepting both disciplinary restrictions and a new program."
+        },
+        {
+          "p": "Perhaps nobody understands the challenges of BLAM rehabilitation quite like Texas."
+        },
+        {
+          "h": "Is the Entire Florida Roster Under Suspicion?",
+          "icon": "🔍"
+        },
+        {
+          "p": "As the evening progressed, the conversation expanded beyond the quarterback position.",
+          "lead": true
+        },
+        {
+          "p": "Florida State questioned whether the alleged manipulation could have extended to other positions."
+        },
+        {
+          "p": "Louisville expressed similar concerns about the integrity of Florida’s roster."
+        },
+        {
+          "p": "Virginia Tech even raised questions about a previous playoff matchup against the Gators."
+        },
+        {
+          "p": "These concerns introduce another significant issue."
+        },
+        {
+          "p": "If one player was improperly developed, how can administrators determine whether the violation was isolated?"
+        },
+        {
+          "p": "Would a broader roster review be necessary?"
+        },
+        {
+          "p": "Should previous competitive results be examined?"
+        },
+        {
+          "p": "At this stage, no evidence presented in the discussion establishes that Florida manipulated additional players or that previous playoff results were directly affected."
+        },
+        {
+          "p": "Those remain questions, not conclusions."
+        },
+        {
+          "p": "Nevertheless, restoring confidence in the program may require more than addressing the original quarterback allegation."
+        },
+        {
+          "h": "From the Swamp to UMass?",
+          "icon": "🚚"
+        },
+        {
+          "p": "Late in the evening, Florida appeared increasingly frustrated with the ongoing controversy.",
+          "lead": true
+        },
+        {
+          "box": "Florida",
+          "p": "“Just suspend me rest of the cycle.”"
+        },
+        {
+          "p": "The statement prompted another round of discussion the following morning."
+        },
+        {
+          "p": "Alabama suggested suspending Florida for the remainder of the season and requiring a move to another university."
+        },
+        {
+          "p": "Washington offered a potential destination."
+        },
+        {
+          "p": "UMass."
+        },
+        {
+          "p": "Whether the Minutemen are prepared to become BLAM’s unofficial rehabilitation facility remains to be determined."
+        },
+        {
+          "p": "For now, Florida’s future in Gainesville remains one of the most closely watched developments of Season 6."
+        },
+        {
+          "h": "The BLAM Investigative Report: Case Status",
+          "icon": "📁"
+        },
+        {
+          "table": {
+            "cols": [
+              "Case file",
+              "Status"
+            ],
+            "rows": [
+              [
+                "Program under scrutiny",
+                "Florida Gators"
+              ],
+              [
+                "Case name",
+                "Gatorgate"
+              ],
+              [
+                "Primary allegation",
+                "Improper quarterback archetype manipulation"
+              ],
+              [
+                "Potential competitive advantage",
+                "Access to additional abilities and alleged removal of attribute caps"
+              ],
+              [
+                "Reported duration",
+                "Approximately three to three-and-a-half seasons"
+              ],
+              [
+                "Plea agreement",
+                "Declined by Florida"
+              ],
+              [
+                "Proposed relocation",
+                "Discussed, but not confirmed"
+              ],
+              [
+                "Additional roster violations",
+                "Unverified"
+              ],
+              [
+                "Final disciplinary outcome",
+                "Not independently confirmed in the available discussion"
+              ]
+            ]
+          }
+        },
+        {
+          "h": "Five Questions BLAM Must Answer",
+          "icon": "❓"
+        },
+        {
+          "item": "1. How much did the alleged quarterback manipulation affect Florida’s competitive performance?",
+          "p": "The quarterback’s reported involvement across multiple seasons makes the potential competitive impact particularly important."
+        },
+        {
+          "item": "2. Was the alleged violation isolated to the quarterback position?",
+          "p": "A broader roster review could help resolve speculation and restore confidence."
+        },
+        {
+          "item": "3. Should previous violations establish sentencing precedent?",
+          "p": "Consistency in administrative decisions is essential to maintaining confidence in league governance."
+        },
+        {
+          "item": "4. Can Florida rebuild its reputation?",
+          "p": "Texas has demonstrated that remaining in the league following disciplinary action is possible. Whether Florida can follow a similar path remains to be seen."
+        },
+        {
+          "item": "5. Will Gatorgate change the way BLAM enforces its rules?",
+          "p": "The controversy may ultimately lead to clearer policies regarding archetype changes, player development, roster inspections and disciplinary procedures."
+        },
+        {
+          "h": "The Verdict: Integrity Is Bigger Than Football",
+          "icon": "👑"
+        },
+        {
+          "p": "BLAM has witnessed championship dynasties, heartbreaking playoff defeats, recruiting battles, coaching controversies and unforgettable rivalries.",
+          "lead": true
+        },
+        {
+          "p": "But competitive integrity remains the foundation upon which every championship is built."
+        },
+        {
+          "p": "Alabama’s three consecutive national championships."
+        },
+        {
+          "p": "Maryland’s back-to-back titles."
+        },
+        {
+          "p": "Every Heisman Trophy winner."
+        },
+        {
+          "p": "Every All-American selection."
+        },
+        {
+          "p": "Every recruiting victory."
+        },
+        {
+          "p": "These accomplishments carry meaning because coaches expect to compete under the same established rules."
+        },
+        {
+          "p": "The Florida controversy presents an opportunity for the league to reinforce those expectations while ensuring that disciplinary decisions are fair, consistent and supported by evidence."
+        },
+        {
+          "p": "Whether Florida ultimately recovers, relocates or faces additional restrictions remains to be seen."
+        },
+        {
+          "p": "One thing, however, is certain."
+        },
+        {
+          "p": "Maryland may currently occupy the throne."
+        },
+        {
+          "p": "Alabama may be plotting its return."
+        },
+        {
+          "p": "But Florida has stolen the headlines."
+        },
+        {
+          "pull": "Season 6 has officially begun.",
+          "pull2": "And court is now in session."
+        },
+        {
+          "sign": "BLAM NEWS — Where Dynasties Are Built, Rivalries Are Born, and Legends Are Made."
+        }
+      ]
+    },
+    {
       "id": "battle-for-the-throne",
       "edition": "Issue 6",
       "kicker": "Season 6 Preseason Special Edition",
