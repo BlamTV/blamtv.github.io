@@ -231,7 +231,7 @@
   ],
 
   "members": [
-    { "twitch": "papitalabi123", "school": "Florida", "abbr": "UF", "color": "#0021A5", "logo": "img/teams/florida.webp" },
+    { "twitch": "papitalabi123", "school": "Michigan State", "abbr": "MSU", "color": "#18453B" },
     { "twitch": "kingruthless1", "school": "LSU", "abbr": "LSU", "color": "#461D7C", "logo": "img/teams/lsu.webp" },
     { "twitch": "oldgkenny28", "school": "USF", "abbr": "USF", "color": "#006747", "aliases": ["South Florida"], "logo": "img/teams/usf.webp" },
     { "twitch": "dreday2603", "school": "Stanford", "abbr": "STAN", "color": "#8C1515", "logo": "img/teams/stanford.jpg" },
