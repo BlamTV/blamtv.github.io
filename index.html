@@ -2342,6 +2342,17 @@ footer .foot-yt a { color: var(--accent); font-weight: 700 }
     for (const k of Object.keys(members)) delete members[k];
     for (const k of Object.keys(bySlug)) delete bySlug[k];
     D.videos = D.videos || []; D.live = D.live || []; D.members = D.members || {};
+    // A stream title left over from an old season ("BLAM Season 5 Week 1" on a Season 6 game) says nothing about the week: go by the date it was streamed.
+    // videoWeeks in league.json names the week for a single broadcast, and wins.
+    const wkStarts = (L.weeks || []).filter(w => w.season === L.season && !isNaN(Date.parse(w.start))).sort((x, y) => Date.parse(x.start) - Date.parse(y.start)), fixedWeeks = L.videoWeeks || {};
+    for (const v of D.videos) {
+      if (v.season !== L.season) continue;
+      if (Number.isInteger(fixedWeeks[v.id])) { v.week = fixedWeeks[v.id]; v.weekFrom = 'admin'; continue; }
+      const said = v.weekFrom === 'title' && String(v.title || '').match(/\bseason\s*(\d{1,2})\b|\bs(\d{1,2})(?!\d)/i);
+      if (!said || Number(said[1] || said[2]) === L.season) continue;
+      const w = wkStarts.filter(x => Date.parse(x.start) <= Date.parse(v.created)).pop();
+      if (w) { v.week = w.week; v.weekFrom = 'date'; }
+    }
     if (document.body.classList.contains('archive')) D.live = [];
     // Only BLAM-titled streams count as league live (banner, matchups, LIVE tags); the rest go to BlamCity
     const must = (L.titleMustIncludeAny || []).map(s => String(s).toLowerCase()).filter(Boolean);
